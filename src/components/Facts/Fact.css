@@ -1,0 +1,130 @@
+.reviews-section {
+    padding: 80px 0;
+    background-color: #f9f9f9;
+    text-align: center;
+    overflow: hidden;
+  }
+  
+  .reviews-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 50px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  
+  .review-slider {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+  }
+  
+  .reviews-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    height: 300px;
+  }
+  
+  .review-item {
+    position: absolute;
+    width: 100%;
+    max-width: 800px;
+    transition: all 0.5s ease;
+    opacity: 0;
+    padding: 0 20px;
+  }
+  
+  .review-item.prev,
+  .review-item.next {
+    opacity: 0.3;
+    filter: blur(4px);
+    transform: scale(0.8);
+  }
+  
+  .review-item.prev {
+    left: -60%;
+  }
+  
+  .review-item.current {
+    opacity: 1;
+    z-index: 2;
+    transform: scale(1);
+    left: 0;
+    right: 0;
+    margin: auto;
+  }
+  
+  .review-item.next {
+    right: -60%;
+  }
+  
+  .review-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: #666;
+    line-height: 1.4;
+    margin-bottom: 20px;
+    font-weight: 400;
+  }
+  
+  .review-author {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem;
+    color: #999;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+  
+  .review-dots {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 40px;
+    position: relative;
+    z-index: 3;
+  }
+  
+  .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #ddd;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .dot.active {
+    background-color: #333;
+  }
+  
+  @media (max-width: 1200px) {
+    .review-item.prev {
+      left: -40%;
+    }
+    
+    .review-item.next {
+      right: -40%;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .review-text {
+      font-size: 1.8rem;
+    }
+    
+    .reviews-title {
+      font-size: 1.6rem;
+    }
+    
+    .review-item.prev,
+    .review-item.next {
+      display: none;
+    }
+  }

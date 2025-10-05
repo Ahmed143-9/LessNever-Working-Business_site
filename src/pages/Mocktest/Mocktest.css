@@ -1,0 +1,17 @@
+.mocktest-page .header-area {
+  background-color: red;
+}
+.mocktest-page {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.mocktest-content {
+  padding-top: 76px; /* Adjust based on your navbar height */
+}
+
+/* Override any navbar transition effects */
+.bg-white {
+  background-color: #fff !important;
+  transition: none !important;
+}

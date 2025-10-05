@@ -1,0 +1,66 @@
+.contact-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .contact-list li {
+    margin-bottom: 0.8rem;  /* Reduced from 1.5rem */
+  }
+  
+  .contact-link {
+    display: flex;
+    align-items: center;
+    padding: 0.6rem;  /* Reduced from 1rem */
+    border-radius: 6px;  /* Reduced from 8px */
+    transition: all 0.3s ease;
+    text-decoration: none;
+    color: inherit;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+  }
+  
+  .contact-link:hover {
+    transform: translateY(-2px);  /* Reduced from -3px */
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    background: rgba(255, 255, 255, 0.2);
+    color: #f5a425;
+  }
+  
+  .contact-link i {
+    font-size: 1.2rem;  /* Reduced from 1.5rem */
+    margin-right: 0.8rem;  /* Reduced from 1rem */
+    width: 2rem;  /* Reduced from 2.5rem */
+    height: 2rem;  /* Reduced from 2.5rem */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 50%;
+    color: #f5a425;
+  }
+  
+  .contact-text {
+    flex: 1;
+    line-height: 1.2;  /* Added to reduce line height */
+  }
+  
+  .contact-text h6 {
+    margin: 0;
+    font-size: 0.9rem;  /* Reduced from 1rem */
+    font-weight: 600;
+    margin-bottom: 0.15rem;  /* Reduced from 0.25rem */
+  }
+  
+  .contact-text span {
+    font-size: 0.8rem;  /* Reduced from 0.9rem */
+    color: #666;
+    word-break: break-all;
+    white-space: normal;
+    display: block;
+    line-height: 1.2;  /* Added to reduce line height */
+  }
+  
+  .contact-link:hover .contact-text span {
+    color: #f5a425;
+  }

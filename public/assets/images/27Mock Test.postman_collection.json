@@ -1,0 +1,4809 @@
+{
+	"info": {
+		"_postman_id": "d18ad726-e091-4670-8d88-e6896e7c1bdb",
+		"name": "Mock Test",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "5672330",
+		"_collection_link": "https://lunar-crescent-108284.postman.co/workspace/Wintel~d3551f07-1039-458f-8a7c-26c229348536/collection/5672330-d18ad726-e091-4670-8d88-e6896e7c1bdb?action=share&source=collection_link&creator=5672330"
+	},
+	"item": [
+		{
+			"name": "Common",
+			"item": [
+				{
+					"name": "clearCache",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "{{url}}/api/clear",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"clear"
+							]
+						},
+						"description": "**View Subscription API Details API** <br>\r\n      1. Api Name: **viewSubsAPIDetails** <br>\r\n      2. Api URI: /api/v1/merchant/viewSubsAPIDetails <br>\r\n      3. Full url:  <br>\r\n         1. http://localhost:8000/api/v1/merchant/viewSubsAPIDetails <br>\r\n      4. **get** Request <br>\r\n      5. **Authorization:** Required <br>\r\n      6. View the documentation and the Postman Collection of the API's <br>"
+					},
+					"response": []
+				},
+				{
+					"name": "test",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "{{url}}/api/test",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"test"
+							]
+						},
+						"description": "**View Subscription API Details API** <br>\r\n      1. Api Name: **viewSubsAPIDetails** <br>\r\n      2. Api URI: /api/v1/merchant/viewSubsAPIDetails <br>\r\n      3. Full url:  <br>\r\n         1. http://localhost:8000/api/v1/merchant/viewSubsAPIDetails <br>\r\n      4. **get** Request <br>\r\n      5. **Authorization:** Required <br>\r\n      6. View the documentation and the Postman Collection of the API's <br>"
+					},
+					"response": []
+				},
+				{
+					"name": "testDB",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "{{url}}/api/testDB",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"testDB"
+							]
+						},
+						"description": "**View Subscription API Details API** <br>\r\n      1. Api Name: **viewSubsAPIDetails** <br>\r\n      2. Api URI: /api/v1/merchant/viewSubsAPIDetails <br>\r\n      3. Full url:  <br>\r\n         1. http://localhost:8000/api/v1/merchant/viewSubsAPIDetails <br>\r\n      4. **get** Request <br>\r\n      5. **Authorization:** Required <br>\r\n      6. View the documentation and the Postman Collection of the API's <br>"
+					},
+					"response": []
+				},
+				{
+					"name": "log-viewer",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "{{url}}/log_cmp_2022-06-12",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"log_cmp_2022-06-12"
+							]
+						},
+						"description": "**View Subscription API Details API** <br>\r\n      1. Api Name: **viewSubsAPIDetails** <br>\r\n      2. Api URI: /api/v1/merchant/viewSubsAPIDetails <br>\r\n      3. Full url:  <br>\r\n         1. http://localhost:8000/api/v1/merchant/viewSubsAPIDetails <br>\r\n      4. **get** Request <br>\r\n      5. **Authorization:** Required <br>\r\n      6. View the documentation and the Postman Collection of the API's <br>"
+					},
+					"response": []
+				},
+				{
+					"name": "bcryptGenerator",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": ""
+						},
+						"url": {
+							"raw": "{{url}}/api/bcryptGenerator/12345678",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"bcryptGenerator",
+								"12345678"
+							]
+						},
+						"description": "**View Subscription API Details API** <br>\r\n      1. Api Name: **viewSubsAPIDetails** <br>\r\n      2. Api URI: /api/v1/merchant/viewSubsAPIDetails <br>\r\n      3. Full url:  <br>\r\n         1. http://localhost:8000/api/v1/merchant/viewSubsAPIDetails <br>\r\n      4. **get** Request <br>\r\n      5. **Authorization:** Required <br>\r\n      6. View the documentation and the Postman Collection of the API's <br>"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Auth",
+			"item": [
+				{
+					"name": "login",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"try{\r",
+									"    pm.environment.set(\"access_token\", pm.response.json().data?.user?.access_token);\r",
+									"}catch(e){\r",
+									"    throw new Error(e.message)\r",
+									"}"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "pagename",
+								"value": "login",
+								"type": "text"
+							},
+							{
+								"key": "hitmap",
+								"value": "login submit",
+								"type": "text"
+							},
+							{
+								"key": "pageurl",
+								"value": "https://otlerp.sslwireless.com/auth/login",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "email",
+									"value": "admin@gmail.com",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "12345678",
+									"description": "shikha, 37",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "MM@@1234567sss",
+									"type": "text",
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "{{url}}/api/v1/login",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"login"
+							]
+						},
+						"description": "- remember_me\n - optional\n - \"remember_me\": true"
+					},
+					"response": [
+						{
+							"name": "login - Success",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "email",
+											"value": "saifur.rahman@sslwireless.com",
+											"type": "text"
+										},
+										{
+											"key": "password",
+											"value": "12345678",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/login",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"login"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:8001"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 18 Oct 2022 10:26:14 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 18 Oct 2022 10:26:14 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.3.11"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "30"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "28"
+								},
+								{
+									"key": "Access-Control-Allow-Origin",
+									"value": "*"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"success\",\n    \"code\": 200,\n    \"data\": {\n        \"user\": {\n            \"access_token\": \"eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiI5IiwianRpIjoiMGIzMDU2OWE3MTU1NTI3NTllNzI0MGMzOTllNTQ0NGRhMzExZTQwYzJlZTY4NzAzNWIzMzcyZTA1MzM4OTkwYWY0YTRlNGUyYTk3OTA4MmMiLCJpYXQiOjE2NjYwODg3NzQsIm5iZiI6MTY2NjA4ODc3NCwiZXhwIjoxNjY2MTAwNzc0LCJzdWIiOiIxIiwic2NvcGVzIjpbXX0.IxoVbAk-7_G301nNr4Z8QxrYwuFtDDtfF52hTRCr6P344-zFiBRbgUv1IFg8mFn8MCvxQH6Tnht0QsGFdz3mjmnoR5rIbfqoGKwnqxFr4qe6QI8gGJKmCoROKOVoBpEx23VoHw_sZC9yYnDXr1F-mOLMJBCFyLP9iH2x9GmoDzvt5kJcD_CjN78SVql1CFDnYjtBMohugD4uTqzET1-wt_2GlJD3fjM19kjAvKnHvfnug8pSw_8v8nWCsXmBVbgWLaYRExBLaq_E89xeG2YJzPZM3Z1SBkyMD4S54nufMIBtr7M54rq-nzyHtyz8rjEnRRAEYu2Y6gDhLF0sUOPjyN3MJAcWU7XW-L4sbQQlxbeO8hcEIQ0CV-OnP8s-j5Dx6CXIi1LyvbVMliC27_z9Wpi05tZEoMzjJeGYLe7t8dJMCdy6jx81IW48t1Kv1TiyJV_ut3r8Qy1y0nBWuYvaZv4-sU1ht-zFVktrWTWMJqhcu0LkYk2eeAwa5n39a-Cpd4lp7J5lTsrAeuzUdWzWZ47WIN13LRrxfZA8FJ_UIA1sO7IqxNX_ow94P7oI4EdQZxeHM0i-GX8GE2mnLO5PPTo7ZWxbjCqGHk6guPErXLK-CFixZkazGY36QlazCxuZmxpxHyPk-fY8fyG0IcD2R55IoiFfLbQn2vVKsSEDGd8\",\n            \"token_type\": \"Bearer\",\n            \"expires_at\": \"2022-10-18 19:46:14\",\n            \"name\": \"Md. saifur rahman\",\n            \"email\": \"saifur.rahman@sslwireless.com\",\n            \"userId\": 1,\n            \"force_password\": 0\n        },\n        \"roles\": [\n            \"Super Admin\"\n        ],\n        \"permissions\": [\n            \"module list\",\n            \"module create\",\n            \"module update\",\n            \"permission list\",\n            \"permission create\",\n            \"permission update\",\n            \"user list\",\n            \"user create\",\n            \"user update\",\n            \"activity log list\"\n        ]\n    },\n    \"message\": [\n        \"Logged in!\"\n    ]\n}"
+						},
+						{
+							"name": "login - failed",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "email",
+											"value": "saifur.rahman@sslwireless.com",
+											"type": "text",
+											"disabled": true
+										},
+										{
+											"key": "password",
+											"value": "12345678",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/login",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"login"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:8001"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 18 Oct 2022 10:26:45 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 18 Oct 2022 10:26:45 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.3.11"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "30"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "27"
+								},
+								{
+									"key": "Access-Control-Allow-Origin",
+									"value": "*"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"failed\",\n    \"code\": 422,\n    \"data\": null,\n    \"message\": [\n        \"The email field is required.\"\n    ]\n}"
+						}
+					]
+				},
+				{
+					"name": "register",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									""
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "pagename",
+								"value": "login",
+								"type": "text"
+							},
+							{
+								"key": "hitmap",
+								"value": "login submit",
+								"type": "text"
+							},
+							{
+								"key": "pageurl",
+								"value": "https://otlerp.sslwireless.com/auth/login",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "name",
+									"value": "test",
+									"type": "text"
+								},
+								{
+									"key": "email",
+									"value": "test4@gmail.com",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "12345678",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{url}}/api/v1/register",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"register"
+							]
+						},
+						"description": "- remember_me\n - optional\n - \"remember_me\": true"
+					},
+					"response": [
+						{
+							"name": "register",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "pagename",
+										"value": "login",
+										"type": "text"
+									},
+									{
+										"key": "hitmap",
+										"value": "login submit",
+										"type": "text"
+									},
+									{
+										"key": "pageurl",
+										"value": "https://otlerp.sslwireless.com/auth/login",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "name",
+											"value": "test",
+											"type": "text"
+										},
+										{
+											"key": "email",
+											"value": "test4@gmail.com",
+											"type": "text"
+										},
+										{
+											"key": "password",
+											"value": "12345678",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/register",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"register"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:84"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 09 Apr 2025 09:24:57 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 09 Apr 2025 09:24:57 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.4.29"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "50"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "46"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"success\",\n    \"code\": 200,\n    \"data\": {\n        \"access_token\": \"eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIxIiwianRpIjoiOWU3NWUyY2ZjNmVjMjEyYzcyYTBiNzIzMjMzNjVmNzNjYmYxMjBiZmU1NzFmZmRkYWQzYWQ2MmYwMDFjY2VkMzlmZWIyMzJjYzdlOGE5ZDciLCJpYXQiOjE3NDQxOTA2OTcuNzI2NjY0LCJuYmYiOjE3NDQxOTA2OTcuNzI2NjY3LCJleHAiOjE3NDY3ODI2OTcuNzIzOTE3LCJzdWIiOiI3Iiwic2NvcGVzIjpbXX0.OBm9vJIXMvj9Iv3tKeydaaM7lR_URCjJfyoW_UAfNzYH-nkXaasDnO2cWA80P2ngdzKnphDDUoTjHMqlyDYWyJM3nGKiNgvUP3CFf-lbT-gCisjxuxs3dYbEMnYqsX3KpfjpEP8LFgP5dVjnyUsjqDVxrkM_rPMEl-s0ApvCnZSpSBsAQMb6mELPpNZ1C3OMqz90QhmZMsHt31nR05-e7SBCBZwPptGjL37ASbpVBMzDCAyW83XN058QVhwG1goG5k6qZ-7fJ6NJAofMIQxaTALOQKv6L8u2IBM54QUiUj8WcjFT1bV1lDa_xtSfhiYJ1hVRM8LRLHp-1AFyGzCTKhRo89FVTrFaDpJAZXlX2-seT2Yc70m_s7k0OedgPIjAtICAZaY01v3ZuYuO0hTZmKgOouGJXbmSqFMqmMWwyHRH0tyLNeVSmq091eo9c4T6tQF3117DYhr5FKlbPoSjUOOmlMTFwXFpV7zKX9qkBveWGB-B-4zydgnEN8Xi3k-Kk6Wmslz1pyaGe6OodbJrP2aXq5z3NS2He-Gj1yV11orM_OVO9GT3IqA-pQgbksXJG_QDNkYn8a2CEIy2BCBsm8I3ubKJ70OpmGFW5T3pU37xawfWTdTJtO3hk0y1pKyDNwDDOivjLWCFJTbDa-DB_9k_5GbVxNgfsWzkqf4Xy0A\",\n        \"token_type\": \"Bearer\",\n        \"expires_at\": \"2025-05-09 15:24:57\",\n        \"name\": \"test\",\n        \"email\": \"test4@gmail.com\",\n        \"roles\": [\n            null\n        ],\n        \"permissions\": [\n            null\n        ]\n    },\n    \"message\": [\n        \"User Created!\"\n    ],\n    \"errors\": null\n}"
+						}
+					]
+				},
+				{
+					"name": "logout",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Authorization",
+								"value": "{{token}}",
+								"type": "text"
+							},
+							{
+								"key": "pagename",
+								"value": "home",
+								"type": "text"
+							},
+							{
+								"key": "hitmap",
+								"value": "logout submit",
+								"type": "text"
+							},
+							{
+								"key": "pageurl",
+								"value": "https://otlerp.sslwireless.com/",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": []
+						},
+						"url": {
+							"raw": "{{url}}/api/v1/logout",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"logout"
+							]
+						},
+						"description": "Logout<br>\r\n      1. **Api Name**: logout<br>\r\n      2. **Api URI**: /api/v1/logout<br>\r\n      3. **Full url**: http://localhost:8000/api/v1/logout<br>\r\n      4. **get Request**<br>\r\n      5. **Auth:** Applied<br>"
+					},
+					"response": [
+						{
+							"name": "logout - success",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Authorization",
+										"value": "{{token}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": []
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/logout",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"logout"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:8001"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 18 Oct 2022 10:36:52 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 18 Oct 2022 10:36:52 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.3.11"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "500"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "498"
+								},
+								{
+									"key": "Access-Control-Allow-Origin",
+									"value": "*"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"success\",\n    \"code\": 200,\n    \"data\": null,\n    \"message\": [\n        \"User Logged Out!\"\n    ]\n}"
+						},
+						{
+							"name": "logout - failed",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Authorization",
+										"value": "{{token}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": []
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/logout",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"logout"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:8001"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 18 Oct 2022 10:37:09 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 18 Oct 2022 10:37:09 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.3.11"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "Access-Control-Allow-Origin",
+									"value": "*"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"error\",\n    \"code\": 401,\n    \"data\": null,\n    \"message\": [\n        \"Unauthenticated.\"\n    ]\n}"
+						}
+					]
+				},
+				{
+					"name": "me",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Authorization",
+								"value": "{{token}}",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": []
+						},
+						"url": {
+							"raw": "{{url}}/api/v1/me",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"me"
+							],
+							"query": [
+								{
+									"key": "access_token",
+									"value": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiI5IiwianRpIjoiZDg2MjA3M2M5NDZhOTMwNmJjNzZlMzEwNTZjMDJiNjJhMzJmNmEyOTgzNzc1NTQyMWIzN2YzNTNmZjBkMjE0OTE3ZmUzYjUxMDE2NmJmOTYiLCJpYXQiOjE2NTQ3NjM3MzEsIm5iZiI6MTY1NDc2MzczMSwiZXhwIjoxNjU0NzY0MDMxLCJzdWIiOiI1Iiwic2NvcGVzIjpbXX0.ObOL5SwUURwXUy6RrL-4dU6yogGsrWoSyMPkhAYaMZfEjGf8Ytz2tbicOD-XJIV702xtARaw8HkJspBkQ37lVFVUiz5cHZgJVsgVugXAXoVo_FKucxwiIMZwDm0sCqePe_j72pcKZdOEWkH8B5IIsR6ipAeK5rOGtwpVKzpUtdiCkKoTgYq2tBmWmxxmDhERbdEqIacB7vA18awGcfQbYb7Y6KQ15URayJ2xKA9Je1YPC-NOo5sRpaElUaesyV_8cWpg6rD8itH38At5HjCtGB0Ervv6O6ekVnN44MJVe0Sms3Vzy1Z_MBWwrQgUCuM1I5vRc8xeHKgS5YdR0LqsB7s3NyzKl2HyOVRIlfC9iUXNhVc3X-1k5BNKpeDRH35fcT_6z5ytlpcd6uvubfMOFeb-vnrNdDZ6a26BtkQgqyT9Xts3oTMafm1WOFYK-Pf2V9hZOul2ivRF2_t8-eSS4yM3wnvCnBpZoMKBYkQZd_AuK7Y_X5yW2bJ4I2UreHXS0lNj4QGiMMcD2Tg-PqqvdC2oWk1UYYbcIj0A7UMMVMxM9oAzO65rx6cjrQZovPoeDmDT9mLxwP_CEEf86sfRAy2zLDpuoOR1ilAlLMpMv-KWh-iNzuQupHTdoW4qyCnuSBq_O5-XK_n4ZdWintLIk4ntLNdfpKGvdTBzG75Ro1Y",
+									"disabled": true
+								}
+							]
+						},
+						"description": "Me <br>\r\n      1. **Api Name**: me <br>\r\n      2. **Api URI**: /api/v1/me<br>\r\n      3. **Full url**: http://localhost:8000/api/v1/me<br>\r\n      4. **get Request**<br>\r\n      5. **Auth:** Applied<br>"
+					},
+					"response": [
+						{
+							"name": "me - failed",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Authorization",
+										"value": "{{token}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": []
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/me",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"me"
+									],
+									"query": [
+										{
+											"key": "access_token",
+											"value": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiI5IiwianRpIjoiZDg2MjA3M2M5NDZhOTMwNmJjNzZlMzEwNTZjMDJiNjJhMzJmNmEyOTgzNzc1NTQyMWIzN2YzNTNmZjBkMjE0OTE3ZmUzYjUxMDE2NmJmOTYiLCJpYXQiOjE2NTQ3NjM3MzEsIm5iZiI6MTY1NDc2MzczMSwiZXhwIjoxNjU0NzY0MDMxLCJzdWIiOiI1Iiwic2NvcGVzIjpbXX0.ObOL5SwUURwXUy6RrL-4dU6yogGsrWoSyMPkhAYaMZfEjGf8Ytz2tbicOD-XJIV702xtARaw8HkJspBkQ37lVFVUiz5cHZgJVsgVugXAXoVo_FKucxwiIMZwDm0sCqePe_j72pcKZdOEWkH8B5IIsR6ipAeK5rOGtwpVKzpUtdiCkKoTgYq2tBmWmxxmDhERbdEqIacB7vA18awGcfQbYb7Y6KQ15URayJ2xKA9Je1YPC-NOo5sRpaElUaesyV_8cWpg6rD8itH38At5HjCtGB0Ervv6O6ekVnN44MJVe0Sms3Vzy1Z_MBWwrQgUCuM1I5vRc8xeHKgS5YdR0LqsB7s3NyzKl2HyOVRIlfC9iUXNhVc3X-1k5BNKpeDRH35fcT_6z5ytlpcd6uvubfMOFeb-vnrNdDZ6a26BtkQgqyT9Xts3oTMafm1WOFYK-Pf2V9hZOul2ivRF2_t8-eSS4yM3wnvCnBpZoMKBYkQZd_AuK7Y_X5yW2bJ4I2UreHXS0lNj4QGiMMcD2Tg-PqqvdC2oWk1UYYbcIj0A7UMMVMxM9oAzO65rx6cjrQZovPoeDmDT9mLxwP_CEEf86sfRAy2zLDpuoOR1ilAlLMpMv-KWh-iNzuQupHTdoW4qyCnuSBq_O5-XK_n4ZdWintLIk4ntLNdfpKGvdTBzG75Ro1Y",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:8001"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 18 Oct 2022 10:37:37 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 18 Oct 2022 10:37:37 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.3.11"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "Access-Control-Allow-Origin",
+									"value": "*"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"error\",\n    \"code\": 401,\n    \"data\": null,\n    \"message\": [\n        \"Unauthenticated.\"\n    ]\n}"
+						},
+						{
+							"name": "me - success",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Authorization",
+										"value": "{{token}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": []
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/me",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"me"
+									],
+									"query": [
+										{
+											"key": "access_token",
+											"value": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiI5IiwianRpIjoiZDg2MjA3M2M5NDZhOTMwNmJjNzZlMzEwNTZjMDJiNjJhMzJmNmEyOTgzNzc1NTQyMWIzN2YzNTNmZjBkMjE0OTE3ZmUzYjUxMDE2NmJmOTYiLCJpYXQiOjE2NTQ3NjM3MzEsIm5iZiI6MTY1NDc2MzczMSwiZXhwIjoxNjU0NzY0MDMxLCJzdWIiOiI1Iiwic2NvcGVzIjpbXX0.ObOL5SwUURwXUy6RrL-4dU6yogGsrWoSyMPkhAYaMZfEjGf8Ytz2tbicOD-XJIV702xtARaw8HkJspBkQ37lVFVUiz5cHZgJVsgVugXAXoVo_FKucxwiIMZwDm0sCqePe_j72pcKZdOEWkH8B5IIsR6ipAeK5rOGtwpVKzpUtdiCkKoTgYq2tBmWmxxmDhERbdEqIacB7vA18awGcfQbYb7Y6KQ15URayJ2xKA9Je1YPC-NOo5sRpaElUaesyV_8cWpg6rD8itH38At5HjCtGB0Ervv6O6ekVnN44MJVe0Sms3Vzy1Z_MBWwrQgUCuM1I5vRc8xeHKgS5YdR0LqsB7s3NyzKl2HyOVRIlfC9iUXNhVc3X-1k5BNKpeDRH35fcT_6z5ytlpcd6uvubfMOFeb-vnrNdDZ6a26BtkQgqyT9Xts3oTMafm1WOFYK-Pf2V9hZOul2ivRF2_t8-eSS4yM3wnvCnBpZoMKBYkQZd_AuK7Y_X5yW2bJ4I2UreHXS0lNj4QGiMMcD2Tg-PqqvdC2oWk1UYYbcIj0A7UMMVMxM9oAzO65rx6cjrQZovPoeDmDT9mLxwP_CEEf86sfRAy2zLDpuoOR1ilAlLMpMv-KWh-iNzuQupHTdoW4qyCnuSBq_O5-XK_n4ZdWintLIk4ntLNdfpKGvdTBzG75Ro1Y",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:84"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 23 Apr 2025 09:59:39 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 23 Apr 2025 09:59:39 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.4.29"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "500"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "499"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"success\",\n    \"code\": 200,\n    \"data\": {\n        \"user\": {\n            \"app_token\": \"7c87cc9e6e8e5a73d2778fdcedcd5c67e8b2e9575b6da9022dbdb4d0b0a8fc80464e3ca6846ad59e\",\n            \"access_token\": \"eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIxIiwianRpIjoiOWU3MzI1Y2RjODliZWNlOThkN2QyYTMxMjEwMWI3Mjg3MGQ5ODA0ZmMzNmEzYTY3YTc5NmYyYjE3MWRiZDE2N2YwNzM5MDY1NjM4MzgxM2YiLCJpYXQiOjE3NDUzODg5NDUuMjc4OTg3LCJuYmYiOjE3NDUzODg5NDUuMjc4OTkxLCJleHAiOjE3NDc5ODA5NDUuMjY2NTk1LCJzdWIiOiIxIiwic2NvcGVzIjpbXX0.OTsdtdLQUhypmTvtUXEDN4l7Fud9DnYg4ytAf86tnHwIz2MXLyhYbG07Q1gPZf0rMDQ5IeurKj-8zS1Fra_FupDme5JIURfZW5WwhZ-woRXLnzLfHzt9FYonTRgJXnt7wY2tW7xKSrez1Of-8c5jXxEumCQHvqV74Rng-ypco17yaJKqJu_sHsR96brprgVN08b2ztOlNAt9E7Vjw6NTtC_pDOHsFuQ_AR-ieMjAbqILLt0TGdY80RiSodV9TSHULNGhLc0vfqbJBQ7cX2sfYwpryx7rlTk_oXxi9Udk0HdfDqJ3wTVYX74GxZ5lHWWjvRZt0JgQBAoo-LfTclSm8ZfTFI0WPid_etrPCqMD0ykC6A_xqyMbw4B_SW6o10GFR4vXK93_c47cL36MSxjmgSd7KLNyP6pQPnS-VplMrV2VPVF844-qZVpOSBPbxZ7zdwV-E3OJEk0mMVjNA1QCv52j_JVdwTO-uRaCjHsV9TSHgUIkUiRs4aqDuLIjCU4tA7_Qb3DjWFAs9mjnvLd-QY9OsCzrRXYYzj09R_1-6ZwUaHIGDeRCubcDQ9iFymvbaN0WzqX_CCshcRs2IMtD5bYBfWlJ02GCfMSewkRht0wJ5dQiOKUiPlsea2EgWM9EWamtCz0NWQVqkdoUreh1K_XpmlyDXRdiO1fHcJX_PIQ\",\n            \"token_type\": \"Bearer\",\n            \"expires_at\": \"2025-05-23 15:59:39\",\n            \"name\": \"Admin\",\n            \"email\": \"admin@gmail.com\",\n            \"userId\": 1,\n            \"force_password\": 0\n        },\n        \"wallet\": {\n            \"client_id\": 1,\n            \"balance\": 300,\n            \"total_purchase_amount\": 900,\n            \"total_refund_amount\": 0\n        },\n        \"active_mock_test_hash\": \"dacec2a42e03c6e5708d0e3c781049\",\n        \"roles\": [\n            \"Super Admin\"\n        ],\n        \"permissions\": [\n            \"audit log list\",\n            \"module list\",\n            \"module create\",\n            \"module update\",\n            \"permission list\",\n            \"permission create\",\n            \"permission update\",\n            \"role list\",\n            \"role create\",\n            \"role update\",\n            \"user list\",\n            \"user create\",\n            \"user update\",\n            \"mock test list\",\n            \"mock test create\",\n            \"mock test update\",\n            \"wallet list\",\n            \"wallet create\",\n            \"wallet update\",\n            \"purchase list\",\n            \"purchase create\",\n            \"purchase update\"\n        ]\n    },\n    \"message\": [\n        \"My data.\"\n    ],\n    \"errors\": null\n}"
+						}
+					]
+				},
+				{
+					"name": "changePassword",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Authorization",
+								"value": "{{token}}",
+								"type": "text"
+							},
+							{
+								"key": "pagename",
+								"value": "home",
+								"type": "text"
+							},
+							{
+								"key": "hitmap",
+								"value": "change password submit",
+								"type": "text"
+							},
+							{
+								"key": "pageurl",
+								"value": "https://otlerp.sslwireless.com/change-password",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "currentPassword",
+									"value": "P@ssword123",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "12345678",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{url}}/api/v1/changePassword",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"changePassword"
+							]
+						},
+						"description": "Change Password<br>\r\n      1. **Api Name**: changePassword<br>\r\n      2. **Api URI**: /api/v1/changePassword<br>\r\n      3. **Full url**: http://localhost:8000/api/v1/changePassword<br>\r\n      4. **post Request**<br>\r\n      5. **Auth:** Applied<br>"
+					},
+					"response": []
+				},
+				{
+					"name": "profileUpdate",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Authorization",
+								"value": "{{token}}",
+								"type": "text"
+							},
+							{
+								"key": "pagename",
+								"value": "profile",
+								"type": "text"
+							},
+							{
+								"key": "hitmap",
+								"value": "profile save",
+								"type": "text"
+							},
+							{
+								"key": "pageurl",
+								"value": "https://otlerp.sslwireless.com/profile",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "name",
+									"value": "Md. saifur rahman",
+									"type": "text"
+								},
+								{
+									"key": "phone",
+									"value": "01703188754",
+									"type": "text"
+								},
+								{
+									"key": "current_password",
+									"value": "",
+									"description": "P@ssword123",
+									"type": "default"
+								},
+								{
+									"key": "new_password",
+									"value": "",
+									"type": "default"
+								},
+								{
+									"key": "new_confirm_password",
+									"value": "P@ssword123",
+									"type": "default",
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "{{url}}/api/v1/profileUpdate",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"profileUpdate"
+							]
+						},
+						"description": "Change Password<br>\r\n      1. **Api Name**: changePassword<br>\r\n      2. **Api URI**: /api/v1/changePassword<br>\r\n      3. **Full url**: http://localhost:8000/api/v1/changePassword<br>\r\n      4. **post Request**<br>\r\n      5. **Auth:** Applied<br>"
+					},
+					"response": [
+						{
+							"name": "profileUpdate - failed",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Authorization",
+										"value": "{{token}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "id",
+											"value": "5",
+											"type": "text"
+										},
+										{
+											"key": "name",
+											"value": "md. saifur rahman",
+											"type": "text"
+										},
+										{
+											"key": "current_password",
+											"value": "123456789",
+											"type": "default"
+										},
+										{
+											"key": "new_password",
+											"value": "12345678",
+											"type": "default"
+										},
+										{
+											"key": "new_confirm_password",
+											"value": "12345678",
+											"type": "default"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/profileUpdate",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"profileUpdate"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:8001"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 18 Oct 2022 10:40:25 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 18 Oct 2022 10:40:25 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.3.11"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "500"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "499"
+								},
+								{
+									"key": "Access-Control-Allow-Origin",
+									"value": "*"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"error\",\n    \"code\": 422,\n    \"data\": null,\n    \"message\": [\n        \"The selected id is invalid.\",\n        \"New password must contain at least one upper case, lower case letter and one number and one special character.\"\n    ]\n}"
+						},
+						{
+							"name": "profileUpdate",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Authorization",
+										"value": "{{token}}",
+										"type": "text"
+									},
+									{
+										"key": "pagename",
+										"value": "profile",
+										"type": "text"
+									},
+									{
+										"key": "hitmap",
+										"value": "profile save",
+										"type": "text"
+									},
+									{
+										"key": "pageurl",
+										"value": "https://otlerp.sslwireless.com/profile",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "name",
+											"value": "Md. saifur rahman",
+											"type": "text"
+										},
+										{
+											"key": "phone",
+											"value": "01703188752",
+											"type": "text"
+										},
+										{
+											"key": "current_password",
+											"value": "12345678",
+											"type": "default",
+											"disabled": true
+										},
+										{
+											"key": "new_password",
+											"value": "12345678",
+											"type": "default",
+											"disabled": true
+										},
+										{
+											"key": "new_confirm_password",
+											"value": "12345678",
+											"type": "default",
+											"disabled": true
+										}
+									]
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/profileUpdate",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"profileUpdate"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:8001"
+								},
+								{
+									"key": "Date",
+									"value": "Mon, 16 Jan 2023 08:45:31 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Mon, 16 Jan 2023 08:45:31 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.3.11"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "500"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "496"
+								},
+								{
+									"key": "Access-Control-Allow-Origin",
+									"value": "*"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"success\",\n    \"code\": 200,\n    \"data\": null,\n    \"message\": [\n        \"Profile successfully updated!\"\n    ]\n}"
+						}
+					]
+				},
+				{
+					"name": "forgot-password-request",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "pagename",
+								"value": "forgot password request",
+								"type": "text"
+							},
+							{
+								"key": "hitmap",
+								"value": "forgot password request",
+								"type": "text"
+							},
+							{
+								"key": "pageurl",
+								"value": "https://otlerp.sslwireless.com/forgot-password-request",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "email",
+									"value": "1193saifur@gmail.com",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{url}}/api/v1/forgot-password-request",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"forgot-password-request"
+							]
+						},
+						"description": "- remember_me\n - optional\n - \"remember_me\": true"
+					},
+					"response": [
+						{
+							"name": "forgot-password-request - Success",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "email",
+											"value": "saifur.rahman@sslwireless.com",
+											"type": "text"
+										},
+										{
+											"key": "email",
+											"value": "admin@gmail.com",
+											"type": "text",
+											"disabled": true
+										}
+									]
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/forgot-password-request",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"forgot-password-request"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:8001"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 19 Oct 2022 05:49:24 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 19 Oct 2022 05:49:24 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.3.11"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "50"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "48"
+								},
+								{
+									"key": "Access-Control-Allow-Origin",
+									"value": "*"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"success\",\n    \"code\": 200,\n    \"data\": {\n        \"user\": {\n            \"name\": \"Md. saifur rahman\",\n            \"full_name\": null,\n            \"email\": \"saifur.rahman@sslwireless.com\",\n            \"userId\": 1\n        },\n        \"code\": {\n            \"expired_at\": \"2022-10-19T05:54:24.069476Z\"\n        }\n    },\n    \"message\": [\n        \"A code will be sent to your email.\"\n    ]\n}"
+						},
+						{
+							"name": "forgot-password-request",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "pagename",
+										"value": "forgot password request",
+										"type": "text"
+									},
+									{
+										"key": "hitmap",
+										"value": "forgot password request",
+										"type": "text"
+									},
+									{
+										"key": "pageurl",
+										"value": "https://otlerp.sslwireless.com/forgot-password-request",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "email",
+											"value": "saifur.rahman@sslwireless.com",
+											"type": "text"
+										},
+										{
+											"key": "email",
+											"value": "admin@gmail.com",
+											"type": "text",
+											"disabled": true
+										}
+									]
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/forgot-password-request",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"forgot-password-request"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:8001"
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 29 Jan 2023 08:36:17 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 29 Jan 2023 08:36:17 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.3.11"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "50"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "49"
+								},
+								{
+									"key": "Access-Control-Allow-Origin",
+									"value": "*"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"success\",\n    \"code\": 200,\n    \"data\": {\n        \"user\": {\n            \"name\": \"Md. saifur rahman\",\n            \"full_name\": null,\n            \"email\": \"saifur.rahman@sslwireless.com\",\n            \"userId\": 1\n        },\n        \"code\": {\n            \"expired_at\": \"2023-01-29T08:41:16.858881Z\"\n        }\n    },\n    \"message\": [\n        \"A code will be sent to your email.\"\n    ]\n}"
+						},
+						{
+							"name": "forgot-password-request",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "pagename",
+										"value": "forgot password request",
+										"type": "text"
+									},
+									{
+										"key": "hitmap",
+										"value": "forgot password request",
+										"type": "text"
+									},
+									{
+										"key": "pageurl",
+										"value": "https://otlerp.sslwireless.com/forgot-password-request",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "email",
+											"value": "saifur.rahman@sslwireless.com",
+											"type": "text"
+										},
+										{
+											"key": "email",
+											"value": "saifur.rahman1193@gmail.com",
+											"type": "text",
+											"disabled": true
+										}
+									]
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/forgot-password-request",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"forgot-password-request"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Date",
+									"value": "Mon, 30 Jan 2023 06:29:56 GMT"
+								},
+								{
+									"key": "Server",
+									"value": "Apache/2.4.37 (Red Hat Enterprise Linux) OpenSSL/1.1.1k"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/8.2.0RC5"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "50"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "48"
+								},
+								{
+									"key": "Access-Control-Allow-Origin",
+									"value": "*"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5, max=100"
+								},
+								{
+									"key": "Connection",
+									"value": "Keep-Alive"
+								},
+								{
+									"key": "Transfer-Encoding",
+									"value": "chunked"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"success\",\n    \"code\": 200,\n    \"data\": {\n        \"user\": {\n            \"name\": \"Md. saifur rahman\",\n            \"email\": \"saifur.rahman@sslwireless.com\",\n            \"userId\": 1\n        },\n        \"code\": {\n            \"expired_at\": \"2023-01-30T06:34:56.882244Z\"\n        }\n    },\n    \"message\": [\n        \"A code will be sent to your email.\"\n    ]\n}"
+						}
+					]
+				},
+				{
+					"name": "forgot-password-code-verify",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "pagename",
+								"value": "forgot password code verify",
+								"type": "text"
+							},
+							{
+								"key": "hitmap",
+								"value": "forgot password code verify",
+								"type": "text"
+							},
+							{
+								"key": "pageurl",
+								"value": "https://otlerp.sslwireless.com/forgot-password-code-verify",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "email",
+									"value": "1193saifur@gmail.com",
+									"description": "required",
+									"type": "text"
+								},
+								{
+									"key": "code",
+									"value": "906921",
+									"description": "required",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{url}}/api/v1/forgot-password-code-verify",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"forgot-password-code-verify"
+							]
+						},
+						"description": "- remember_me\n - optional\n - \"remember_me\": true"
+					},
+					"response": [
+						{
+							"name": "forgot-password-code-verify - failed",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "code",
+											"value": "349388",
+											"description": "required",
+											"type": "text"
+										},
+										{
+											"key": "email",
+											"value": "admin@gmail.com",
+											"description": "required",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/forgot-password-code-verify",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"forgot-password-code-verify"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:8001"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 19 Oct 2022 05:58:37 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 19 Oct 2022 05:58:37 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.3.11"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "50"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "49"
+								},
+								{
+									"key": "Access-Control-Allow-Origin",
+									"value": "*"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"failed\",\n    \"code\": 422,\n    \"data\": null,\n    \"message\": [\n        \"The selected email is invalid.\",\n        \"The selected code is invalid.\"\n    ]\n}"
+						},
+						{
+							"name": "forgot-password-code-verify - success",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "code",
+											"value": "807538",
+											"description": "required",
+											"type": "text"
+										},
+										{
+											"key": "email",
+											"value": "saifur.rahman@sslwireless.com",
+											"description": "required",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/forgot-password-code-verify",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"forgot-password-code-verify"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:8001"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 19 Oct 2022 06:38:44 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 19 Oct 2022 06:38:44 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.3.11"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "50"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "46"
+								},
+								{
+									"key": "Access-Control-Allow-Origin",
+									"value": "*"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"success\",\n    \"code\": 200,\n    \"data\": {\n        \"user\": {\n            \"name\": \"Md. saifur rahman\",\n            \"full_name\": null,\n            \"email\": \"saifur.rahman@sslwireless.com\",\n            \"userId\": 1\n        }\n    },\n    \"message\": [\n        \"Code is successfully verified.\"\n    ]\n}"
+						},
+						{
+							"name": "forgot-password-code-verify",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "pagename",
+										"value": "forgot password code verify",
+										"type": "text"
+									},
+									{
+										"key": "hitmap",
+										"value": "forgot password code verify",
+										"type": "text"
+									},
+									{
+										"key": "pageurl",
+										"value": "https://otlerp.sslwireless.com/forgot-password-code-verify",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "email",
+											"value": "saifur.rahman@sslwireless.com",
+											"description": "required",
+											"type": "text"
+										},
+										{
+											"key": "code",
+											"value": "827764",
+											"description": "required",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/forgot-password-code-verify",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"forgot-password-code-verify"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:8001"
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 29 Jan 2023 08:38:12 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 29 Jan 2023 08:38:12 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.3.11"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "50"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "44"
+								},
+								{
+									"key": "Access-Control-Allow-Origin",
+									"value": "*"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"success\",\n    \"code\": 200,\n    \"data\": {\n        \"user\": {\n            \"name\": \"Md. saifur rahman\",\n            \"full_name\": null,\n            \"email\": \"saifur.rahman@sslwireless.com\",\n            \"userId\": 1\n        }\n    },\n    \"message\": [\n        \"Code is successfully verified.\"\n    ]\n}"
+						}
+					]
+				},
+				{
+					"name": "password-reset",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "pagename",
+								"value": "password reset",
+								"type": "text"
+							},
+							{
+								"key": "hitmap",
+								"value": "password reset",
+								"type": "text"
+							},
+							{
+								"key": "pageurl",
+								"value": "https://otlerp.sslwireless.com/password-reset",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "password",
+									"value": "MM@@1234567sss",
+									"description": "required",
+									"type": "text"
+								},
+								{
+									"key": "password_confirm",
+									"value": "MM@@1234567sss",
+									"description": "required",
+									"type": "text"
+								},
+								{
+									"key": "code",
+									"value": "906921",
+									"description": "required",
+									"type": "text"
+								},
+								{
+									"key": "email",
+									"value": "1193saifur@gmail.com",
+									"description": "required",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{url}}/api/v1/password-reset",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"password-reset"
+							]
+						},
+						"description": "- remember_me\n - optional\n - \"remember_me\": true"
+					},
+					"response": [
+						{
+							"name": "password-reset",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "pagename",
+										"value": "password reset",
+										"type": "text"
+									},
+									{
+										"key": "hitmap",
+										"value": "password reset",
+										"type": "text"
+									},
+									{
+										"key": "pageurl",
+										"value": "https://otlerp.sslwireless.com/password-reset",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "password",
+											"value": "MM@@1234567sss",
+											"description": "required",
+											"type": "text"
+										},
+										{
+											"key": "password_confirm",
+											"value": "MM@@1234567sss",
+											"description": "required",
+											"type": "text"
+										},
+										{
+											"key": "code",
+											"value": "827764",
+											"description": "required",
+											"type": "text"
+										},
+										{
+											"key": "email",
+											"value": "saifur.rahman@sslwireless.com",
+											"description": "required",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/password-reset",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"password-reset"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:8001"
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 29 Jan 2023 08:38:56 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 29 Jan 2023 08:38:56 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.3.11"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "50"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "42"
+								},
+								{
+									"key": "Access-Control-Allow-Origin",
+									"value": "*"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"success\",\n    \"code\": 200,\n    \"data\": {\n        \"user\": {\n            \"name\": \"Md. saifur rahman\",\n            \"full_name\": null,\n            \"email\": \"saifur.rahman@sslwireless.com\",\n            \"userId\": 1\n        }\n    },\n    \"message\": [\n        \"Password successfully changed!\"\n    ]\n}"
+						},
+						{
+							"name": "password-reset",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "pagename",
+										"value": "password reset",
+										"type": "text"
+									},
+									{
+										"key": "hitmap",
+										"value": "password reset",
+										"type": "text"
+									},
+									{
+										"key": "pageurl",
+										"value": "https://otlerp.sslwireless.com/password-reset",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "password",
+											"value": "MM@@1234567sss",
+											"description": "required",
+											"type": "text"
+										},
+										{
+											"key": "password_confirm",
+											"value": "MM@@1234567sss",
+											"description": "required",
+											"type": "text"
+										},
+										{
+											"key": "code",
+											"value": "827764",
+											"description": "required",
+											"type": "text"
+										},
+										{
+											"key": "email",
+											"value": "saifur.rahman@sslwireless.com",
+											"description": "required",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/password-reset",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"password-reset"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:8001"
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 29 Jan 2023 08:39:06 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 29 Jan 2023 08:39:06 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.3.11"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "50"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "41"
+								},
+								{
+									"key": "Access-Control-Allow-Origin",
+									"value": "*"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"failed\",\n    \"code\": 422,\n    \"data\": null,\n    \"message\": [\n        \"Password is already changed! Your action will be reported!\"\n    ]\n}"
+						},
+						{
+							"name": "password-reset",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "pagename",
+										"value": "password reset",
+										"type": "text"
+									},
+									{
+										"key": "hitmap",
+										"value": "password reset",
+										"type": "text"
+									},
+									{
+										"key": "pageurl",
+										"value": "https://otlerp.sslwireless.com/password-reset",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "password",
+											"value": "MM@@1234567sss",
+											"description": "required",
+											"type": "text"
+										},
+										{
+											"key": "password_confirm",
+											"value": "MM@@1234567sss",
+											"description": "required",
+											"type": "text"
+										},
+										{
+											"key": "code",
+											"value": "827764",
+											"description": "required",
+											"type": "text"
+										},
+										{
+											"key": "email",
+											"value": "saifur.rahman@sslwireless.com",
+											"description": "required",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/password-reset",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"password-reset"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:8001"
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 29 Jan 2023 08:39:41 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 29 Jan 2023 08:39:41 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.3.11"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "50"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "40"
+								},
+								{
+									"key": "Access-Control-Allow-Origin",
+									"value": "*"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"failed\",\n    \"code\": 422,\n    \"data\": null,\n    \"message\": [\n        \"The selected code is invalid.\"\n    ]\n}"
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Mock Test",
+			"item": [
+				{
+					"name": "list-paginate",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{token}}",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text",
+								"disabled": true
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": []
+						},
+						"url": {
+							"raw": "{{url}}/api/v1/mock-test/list-paginate",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"mock-test",
+								"list-paginate"
+							],
+							"query": [
+								{
+									"key": "page",
+									"value": "1",
+									"disabled": true
+								},
+								{
+									"key": "sort[column]",
+									"value": "id",
+									"disabled": true
+								},
+								{
+									"key": "sort[table]",
+									"value": "",
+									"disabled": true
+								},
+								{
+									"key": "sort[order]",
+									"value": "asc",
+									"disabled": true
+								},
+								{
+									"key": "title",
+									"value": "1",
+									"disabled": true
+								},
+								{
+									"key": "mock_test_id",
+									"value": "1",
+									"disabled": true
+								},
+								{
+									"key": "perPage",
+									"value": "4",
+									"description": "optional",
+									"disabled": true
+								},
+								{
+									"key": "pricing_status",
+									"value": "free",
+									"description": "paid, free",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "list-paginate",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "{{token}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text",
+										"disabled": true
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": []
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/mock-test/list-paginate",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"mock-test",
+										"list-paginate"
+									],
+									"query": [
+										{
+											"key": "page",
+											"value": "1",
+											"disabled": true
+										},
+										{
+											"key": "sort[column]",
+											"value": "id",
+											"disabled": true
+										},
+										{
+											"key": "sort[table]",
+											"value": "",
+											"disabled": true
+										},
+										{
+											"key": "sort[order]",
+											"value": "asc",
+											"disabled": true
+										},
+										{
+											"key": "title",
+											"value": "1",
+											"disabled": true
+										},
+										{
+											"key": "mock_test_id",
+											"value": "1",
+											"disabled": true
+										},
+										{
+											"key": "perPage",
+											"value": "4",
+											"description": "optional",
+											"disabled": true
+										},
+										{
+											"key": "pricing_status",
+											"value": "free",
+											"description": "paid, free",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:84"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 23 Apr 2025 05:50:19 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 23 Apr 2025 05:50:19 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.4.29"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "500"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "498"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"success\",\n    \"code\": 200,\n    \"data\": {\n        \"paginator\": {\n            \"current_page\": 1,\n            \"total_pages\": 2,\n            \"previous_page_url\": null,\n            \"next_page_url\": \"http://localhost:84/api/v1/mock-test/list-paginate?page=2\",\n            \"record_per_page\": 10,\n            \"current_page_items_count\": 10,\n            \"total_count\": 20,\n            \"pagination_last_page\": 2\n        },\n        \"data\": [\n            {\n                \"id\": 20,\n                \"title\": \"BCS 14\",\n                \"desc\": \"sbsbsn\",\n                \"file_path\": null,\n                \"price\": 50,\n                \"time_s\": 300,\n                \"mock_test_hash\": \"0c9831fa26ea9f81d71b7a9d63280c\",\n                \"mock_test_ques_count\": 10\n            },\n            {\n                \"id\": 19,\n                \"title\": \"Bcs Test\",\n                \"desc\": \"Its a demo test description\",\n                \"file_path\": \"/uploads/modules/general/c15b5a33-2d21-434f-9cec-9c03a318a0e9_20250408113924.png\",\n                \"price\": 10,\n                \"time_s\": 300,\n                \"mock_test_hash\": \"f9c1a1d04ea72ef310a4796785a94e\",\n                \"mock_test_ques_count\": 0\n            },\n            {\n                \"id\": 18,\n                \"title\": \"test\",\n                \"desc\": \"test\",\n                \"file_path\": null,\n                \"price\": 0,\n                \"time_s\": 300,\n                \"mock_test_hash\": \"d0528da5c5f0a537efe826bbb82017\",\n                \"mock_test_ques_count\": 2\n            },\n            {\n                \"id\": 17,\n                \"title\": \"test\",\n                \"desc\": \"test\",\n                \"file_path\": null,\n                \"price\": 0,\n                \"time_s\": 300,\n                \"mock_test_hash\": \"002f908a23939b2b447d8f52b55f02\",\n                \"mock_test_ques_count\": 0\n            },\n            {\n                \"id\": 16,\n                \"title\": \"test\",\n                \"desc\": \"test\",\n                \"file_path\": null,\n                \"price\": 0,\n                \"time_s\": 300,\n                \"mock_test_hash\": \"da0b6807aff3a3f46d900c717fb7d8\",\n                \"mock_test_ques_count\": 0\n            },\n            {\n                \"id\": 15,\n                \"title\": \"BCS\",\n                \"desc\": \"vvgg\",\n                \"file_path\": null,\n                \"price\": 100,\n                \"time_s\": 300,\n                \"mock_test_hash\": \"635f88a0b384efb080fc55967a1a94\",\n                \"mock_test_ques_count\": 0\n            },\n            {\n                \"id\": 14,\n                \"title\": \"Bcs-2010\",\n                \"desc\": \"iIts  the question\",\n                \"file_path\": null,\n                \"price\": 10,\n                \"time_s\": 300,\n                \"mock_test_hash\": \"d9cb97ae00f25c7f85d608b6dab9c1\",\n                \"mock_test_ques_count\": 2\n            },\n            {\n                \"id\": 13,\n                \"title\": \"Bcs-2010\",\n                \"desc\": \"iIts  the question\",\n                \"file_path\": null,\n                \"price\": 10,\n                \"time_s\": 300,\n                \"mock_test_hash\": \"1fe16bb14e57a8dffcc185f9ab5655\",\n                \"mock_test_ques_count\": 0\n            },\n            {\n                \"id\": 12,\n                \"title\": \"A level English II\",\n                \"desc\": \"Cambridge\",\n                \"file_path\": null,\n                \"price\": 0,\n                \"time_s\": 300,\n                \"mock_test_hash\": \"881379f6bccfa3823a91823865e319\",\n                \"mock_test_ques_count\": 2\n            },\n            {\n                \"id\": 11,\n                \"title\": \"page check\",\n                \"desc\": \"Abcd\",\n                \"file_path\": \"/uploads/modules/general/img-20240509-wa0029_20250316125144.jpg\",\n                \"price\": 11,\n                \"time_s\": 300,\n                \"mock_test_hash\": \"f9af86a8242196db33f2b01c985d6d\",\n                \"mock_test_ques_count\": 2\n            }\n        ]\n    },\n    \"message\": [\n        \"Data list\"\n    ],\n    \"errors\": null\n}"
+						}
+					]
+				},
+				{
+					"name": "filter-data",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{token}}",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text",
+								"disabled": true
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": []
+						},
+						"url": {
+							"raw": "{{url}}/api/v1/mock-test/filter-data",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"mock-test",
+								"filter-data"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "filter-data",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "{{token}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text",
+										"disabled": true
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": []
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/mock-test/filter-data",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"mock-test",
+										"filter-data"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:84"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 23 Apr 2025 05:51:18 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 23 Apr 2025 05:51:18 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.4.29"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "500"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "499"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"success\",\n    \"code\": 200,\n    \"data\": {\n        \"title_list\": [\n            {\n                \"value\": \"dacec2a42e03c6e5708d0e3c781049\",\n                \"label\": \"testtttttttttttt\"\n            },\n            {\n                \"value\": \"5aaf77f5c0b4458afdb5f33133fae5\",\n                \"label\": \"Test 2\"\n            },\n            {\n                \"value\": \"4ed04d0aab295db7582d4d50890411\",\n                \"label\": \"test 3\"\n            },\n            {\n                \"value\": \"81381222a1ee6b9660a7150d7d5480\",\n                \"label\": \"test 3-update check\"\n            },\n            {\n                \"value\": \"34dd47a63fb9b54d32f68d88869ab6\",\n                \"label\": \"test 3-update check\"\n            },\n            {\n                \"value\": \"cd545ae20b783cb92a46c24bb55281\",\n                \"label\": \"test 3-update check 233\"\n            },\n            {\n                \"value\": \"d6922cde0af7c883f5b2aa2d634adb\",\n                \"label\": \"test 34\"\n            },\n            {\n                \"value\": \"c7dc12e256185d1435012abee6e00a\",\n                \"label\": \"test 3-update check 76667\"\n            },\n            {\n                \"value\": \"459fa4f9d388c7f5d4d107238cdf79\",\n                \"label\": \"New Demo\"\n            },\n            {\n                \"value\": \"4c29559f064a93c4c2467c74ea233f\",\n                \"label\": \"New Demo\"\n            },\n            {\n                \"value\": \"f9af86a8242196db33f2b01c985d6d\",\n                \"label\": \"page check\"\n            },\n            {\n                \"value\": \"881379f6bccfa3823a91823865e319\",\n                \"label\": \"A level English II\"\n            },\n            {\n                \"value\": \"1fe16bb14e57a8dffcc185f9ab5655\",\n                \"label\": \"Bcs-2010\"\n            },\n            {\n                \"value\": \"d9cb97ae00f25c7f85d608b6dab9c1\",\n                \"label\": \"Bcs-2010\"\n            },\n            {\n                \"value\": \"635f88a0b384efb080fc55967a1a94\",\n                \"label\": \"BCS\"\n            },\n            {\n                \"value\": \"da0b6807aff3a3f46d900c717fb7d8\",\n                \"label\": \"test\"\n            },\n            {\n                \"value\": \"002f908a23939b2b447d8f52b55f02\",\n                \"label\": \"test\"\n            },\n            {\n                \"value\": \"d0528da5c5f0a537efe826bbb82017\",\n                \"label\": \"test\"\n            },\n            {\n                \"value\": \"f9c1a1d04ea72ef310a4796785a94e\",\n                \"label\": \"Bcs Test\"\n            },\n            {\n                \"value\": \"0c9831fa26ea9f81d71b7a9d63280c\",\n                \"label\": \"BCS 14\"\n            }\n        ]\n    },\n    \"message\": [\n        \"filter list\"\n    ],\n    \"errors\": null\n}"
+						}
+					]
+				},
+				{
+					"name": "single-data",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{token}}",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text",
+								"disabled": true
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": []
+						},
+						"url": {
+							"raw": "{{url}}/api/v1/mock-test/single-data/dacec2a42e03c6e5708d0e3c781049",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"mock-test",
+								"single-data",
+								"dacec2a42e03c6e5708d0e3c781049"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "single-data",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "{{token}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text",
+										"disabled": true
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": []
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/mock-test/single-data/1",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"mock-test",
+										"single-data",
+										"1"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:84"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 25 Mar 2025 07:36:41 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 25 Mar 2025 07:36:41 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.4.29"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "500"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "498"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"success\",\n    \"code\": 200,\n    \"data\": {\n        \"id\": 1,\n        \"title\": \"testtttttttttttt\",\n        \"desc\": \"test\",\n        \"file_path\": \"test\",\n        \"price\": 100,\n        \"created_at\": \"2025-03-13 15:27:43\",\n        \"created_by\": 1,\n        \"updated_at\": \"2025-03-14 01:53:46\",\n        \"updated_by\": 1,\n        \"mock_test_ques\": [\n            {\n                \"id\": 3,\n                \"mock_test_id\": 1,\n                \"question\": \"What is the capital of France?\",\n                \"mock_test_quest_type_id\": 1,\n                \"created_at\": \"2025-03-13 15:29:34\",\n                \"answer_detail\": \"only Paris is the correct answer.\",\n                \"mock_test_ques_options\": [\n                    {\n                        \"id\": 9,\n                        \"mock_test_id\": 1,\n                        \"mock_test_ques_id\": 3,\n                        \"title\": \"Paris\",\n                        \"is_answer\": 1,\n                        \"created_at\": \"2025-03-13 15:29:34\"\n                    },\n                    {\n                        \"id\": 10,\n                        \"mock_test_id\": 1,\n                        \"mock_test_ques_id\": 3,\n                        \"title\": \"London\",\n                        \"is_answer\": 0,\n                        \"created_at\": \"2025-03-13 15:29:34\"\n                    },\n                    {\n                        \"id\": 11,\n                        \"mock_test_id\": 1,\n                        \"mock_test_ques_id\": 3,\n                        \"title\": \"Berlin\",\n                        \"is_answer\": 0,\n                        \"created_at\": \"2025-03-13 15:29:34\"\n                    },\n                    {\n                        \"id\": 12,\n                        \"mock_test_id\": 1,\n                        \"mock_test_ques_id\": 3,\n                        \"title\": \"Madrid\",\n                        \"is_answer\": 0,\n                        \"created_at\": \"2025-03-13 15:29:34\"\n                    }\n                ],\n                \"mock_test_quest_type\": {\n                    \"id\": 1,\n                    \"question_type\": \"Single Answer\"\n                }\n            },\n            {\n                \"id\": 4,\n                \"mock_test_id\": 1,\n                \"question\": \"Which of the following are programming languages?\",\n                \"mock_test_quest_type_id\": 2,\n                \"created_at\": \"2025-03-13 15:29:34\",\n                \"answer_detail\": \"the correct answers are Python, JavaScript.\",\n                \"mock_test_ques_options\": [\n                    {\n                        \"id\": 13,\n                        \"mock_test_id\": 1,\n                        \"mock_test_ques_id\": 4,\n                        \"title\": \"Python\",\n                        \"is_answer\": 1,\n                        \"created_at\": \"2025-03-13 15:29:34\"\n                    },\n                    {\n                        \"id\": 14,\n                        \"mock_test_id\": 1,\n                        \"mock_test_ques_id\": 4,\n                        \"title\": \"JavaScript\",\n                        \"is_answer\": 1,\n                        \"created_at\": \"2025-03-13 15:29:34\"\n                    },\n                    {\n                        \"id\": 15,\n                        \"mock_test_id\": 1,\n                        \"mock_test_ques_id\": 4,\n                        \"title\": \"HTML\",\n                        \"is_answer\": 0,\n                        \"created_at\": \"2025-03-13 15:29:34\"\n                    },\n                    {\n                        \"id\": 16,\n                        \"mock_test_id\": 1,\n                        \"mock_test_ques_id\": 4,\n                        \"title\": \"CSS\",\n                        \"is_answer\": 0,\n                        \"created_at\": \"2025-03-13 15:29:34\"\n                    }\n                ],\n                \"mock_test_quest_type\": {\n                    \"id\": 2,\n                    \"question_type\": \"Multiple Answer\"\n                }\n            }\n        ]\n    },\n    \"message\": [\n        \"Single data\"\n    ],\n    \"errors\": null\n}"
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Purchase",
+			"item": [
+				{
+					"name": "list-paginate",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{token}}",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text",
+								"disabled": true
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": []
+						},
+						"url": {
+							"raw": "{{url}}/api/v1/purchase/list-paginate",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"purchase",
+								"list-paginate"
+							],
+							"query": [
+								{
+									"key": "page",
+									"value": "1",
+									"disabled": true
+								},
+								{
+									"key": "sort[column]",
+									"value": "id",
+									"disabled": true
+								},
+								{
+									"key": "sort[table]",
+									"value": "",
+									"disabled": true
+								},
+								{
+									"key": "sort[order]",
+									"value": "asc",
+									"disabled": true
+								},
+								{
+									"key": "client_id",
+									"value": "1",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "list-paginate",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "{{token}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text",
+										"disabled": true
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": []
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/purchase/list-paginate",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"purchase",
+										"list-paginate"
+									],
+									"query": [
+										{
+											"key": "page",
+											"value": "1",
+											"disabled": true
+										},
+										{
+											"key": "sort[column]",
+											"value": "id",
+											"disabled": true
+										},
+										{
+											"key": "sort[table]",
+											"value": "",
+											"disabled": true
+										},
+										{
+											"key": "sort[order]",
+											"value": "asc",
+											"disabled": true
+										},
+										{
+											"key": "client_id",
+											"value": "1",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:84"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 08 Apr 2025 12:08:58 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 08 Apr 2025 12:08:58 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.4.29"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "500"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "499"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"success\",\n    \"code\": 200,\n    \"data\": {\n        \"paginator\": {\n            \"current_page\": 1,\n            \"total_pages\": 1,\n            \"previous_page_url\": null,\n            \"next_page_url\": null,\n            \"record_per_page\": 10,\n            \"current_page_items_count\": 2,\n            \"total_count\": 2,\n            \"pagination_last_page\": 1\n        },\n        \"data\": [\n            {\n                \"id\": 2,\n                \"purchase_type_id\": 1,\n                \"mock_test_id\": 1,\n                \"amount\": 100,\n                \"client_id\": 1,\n                \"created_at\": \"2025-04-08 18:07:59\",\n                \"created_by\": 1,\n                \"updated_at\": null,\n                \"updated_by\": null,\n                \"purchase_type\": {\n                    \"id\": 1,\n                    \"purchase_type\": \"Mock Test\"\n                }\n            },\n            {\n                \"id\": 1,\n                \"purchase_type_id\": 1,\n                \"mock_test_id\": 1,\n                \"amount\": 100,\n                \"client_id\": 1,\n                \"created_at\": \"2025-04-08 18:07:54\",\n                \"created_by\": 1,\n                \"updated_at\": null,\n                \"updated_by\": null,\n                \"purchase_type\": {\n                    \"id\": 1,\n                    \"purchase_type\": \"Mock Test\"\n                }\n            }\n        ]\n    },\n    \"message\": [\n        \"Data list\"\n    ],\n    \"errors\": null\n}"
+						},
+						{
+							"name": "list-paginate",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "{{token}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text",
+										"disabled": true
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": []
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/purchase/list-paginate",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"purchase",
+										"list-paginate"
+									],
+									"query": [
+										{
+											"key": "page",
+											"value": "1",
+											"disabled": true
+										},
+										{
+											"key": "sort[column]",
+											"value": "id",
+											"disabled": true
+										},
+										{
+											"key": "sort[table]",
+											"value": "",
+											"disabled": true
+										},
+										{
+											"key": "sort[order]",
+											"value": "asc",
+											"disabled": true
+										},
+										{
+											"key": "client_id",
+											"value": "1",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:84"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 09 Apr 2025 05:12:21 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 09 Apr 2025 05:12:21 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.4.29"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "500"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "499"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"success\",\n    \"code\": 200,\n    \"data\": {\n        \"paginator\": {\n            \"current_page\": 1,\n            \"total_pages\": 1,\n            \"previous_page_url\": null,\n            \"next_page_url\": null,\n            \"record_per_page\": 10,\n            \"current_page_items_count\": 10,\n            \"total_count\": 10,\n            \"pagination_last_page\": 1\n        },\n        \"data\": [\n            {\n                \"id\": 10,\n                \"purchase_type_id\": 1,\n                \"mock_test_id\": 1,\n                \"amount\": 100,\n                \"client_id\": 1,\n                \"created_at\": \"2025-04-09 10:41:01\",\n                \"created_by\": 1,\n                \"updated_at\": null,\n                \"updated_by\": null,\n                \"purchase_type\": {\n                    \"id\": 1,\n                    \"purchase_type\": \"Mock Test\"\n                },\n                \"mock_test\": {\n                    \"id\": 1,\n                    \"title\": \"testtttttttttttt\",\n                    \"desc\": \"test\",\n                    \"file_path\": \"test\",\n                    \"price\": 100,\n                    \"time_s\": 300,\n                    \"created_at\": \"2025-03-13 15:27:43\",\n                    \"created_by\": 1,\n                    \"updated_at\": \"2025-03-14 01:53:46\",\n                    \"updated_by\": 1\n                },\n                \"client\": {\n                    \"id\": 1,\n                    \"name\": \"Admin\",\n                    \"email\": \"admin@gmail.com\",\n                    \"roles_comma_seperated\": \"Super Admin\",\n                    \"roles_names_array\": [\n                        \"Super Admin\"\n                    ]\n                }\n            },\n            {\n                \"id\": 9,\n                \"purchase_type_id\": 1,\n                \"mock_test_id\": 1,\n                \"amount\": 100,\n                \"client_id\": 1,\n                \"created_at\": \"2025-04-08 18:43:07\",\n                \"created_by\": 1,\n                \"updated_at\": null,\n                \"updated_by\": null,\n                \"purchase_type\": {\n                    \"id\": 1,\n                    \"purchase_type\": \"Mock Test\"\n                },\n                \"mock_test\": {\n                    \"id\": 1,\n                    \"title\": \"testtttttttttttt\",\n                    \"desc\": \"test\",\n                    \"file_path\": \"test\",\n                    \"price\": 100,\n                    \"time_s\": 300,\n                    \"created_at\": \"2025-03-13 15:27:43\",\n                    \"created_by\": 1,\n                    \"updated_at\": \"2025-03-14 01:53:46\",\n                    \"updated_by\": 1\n                },\n                \"client\": {\n                    \"id\": 1,\n                    \"name\": \"Admin\",\n                    \"email\": \"admin@gmail.com\",\n                    \"roles_comma_seperated\": \"Super Admin\",\n                    \"roles_names_array\": [\n                        \"Super Admin\"\n                    ]\n                }\n            },\n            {\n                \"id\": 8,\n                \"purchase_type_id\": 1,\n                \"mock_test_id\": 1,\n                \"amount\": 100,\n                \"client_id\": 1,\n                \"created_at\": \"2025-04-08 18:38:51\",\n                \"created_by\": 1,\n                \"updated_at\": null,\n                \"updated_by\": null,\n                \"purchase_type\": {\n                    \"id\": 1,\n                    \"purchase_type\": \"Mock Test\"\n                },\n                \"mock_test\": {\n                    \"id\": 1,\n                    \"title\": \"testtttttttttttt\",\n                    \"desc\": \"test\",\n                    \"file_path\": \"test\",\n                    \"price\": 100,\n                    \"time_s\": 300,\n                    \"created_at\": \"2025-03-13 15:27:43\",\n                    \"created_by\": 1,\n                    \"updated_at\": \"2025-03-14 01:53:46\",\n                    \"updated_by\": 1\n                },\n                \"client\": {\n                    \"id\": 1,\n                    \"name\": \"Admin\",\n                    \"email\": \"admin@gmail.com\",\n                    \"roles_comma_seperated\": \"Super Admin\",\n                    \"roles_names_array\": [\n                        \"Super Admin\"\n                    ]\n                }\n            },\n            {\n                \"id\": 7,\n                \"purchase_type_id\": 1,\n                \"mock_test_id\": 1,\n                \"amount\": 100,\n                \"client_id\": 1,\n                \"created_at\": \"2025-04-08 18:38:37\",\n                \"created_by\": 1,\n                \"updated_at\": null,\n                \"updated_by\": null,\n                \"purchase_type\": {\n                    \"id\": 1,\n                    \"purchase_type\": \"Mock Test\"\n                },\n                \"mock_test\": {\n                    \"id\": 1,\n                    \"title\": \"testtttttttttttt\",\n                    \"desc\": \"test\",\n                    \"file_path\": \"test\",\n                    \"price\": 100,\n                    \"time_s\": 300,\n                    \"created_at\": \"2025-03-13 15:27:43\",\n                    \"created_by\": 1,\n                    \"updated_at\": \"2025-03-14 01:53:46\",\n                    \"updated_by\": 1\n                },\n                \"client\": {\n                    \"id\": 1,\n                    \"name\": \"Admin\",\n                    \"email\": \"admin@gmail.com\",\n                    \"roles_comma_seperated\": \"Super Admin\",\n                    \"roles_names_array\": [\n                        \"Super Admin\"\n                    ]\n                }\n            },\n            {\n                \"id\": 6,\n                \"purchase_type_id\": 1,\n                \"mock_test_id\": 1,\n                \"amount\": 100,\n                \"client_id\": 1,\n                \"created_at\": \"2025-04-08 18:38:27\",\n                \"created_by\": 1,\n                \"updated_at\": null,\n                \"updated_by\": null,\n                \"purchase_type\": {\n                    \"id\": 1,\n                    \"purchase_type\": \"Mock Test\"\n                },\n                \"mock_test\": {\n                    \"id\": 1,\n                    \"title\": \"testtttttttttttt\",\n                    \"desc\": \"test\",\n                    \"file_path\": \"test\",\n                    \"price\": 100,\n                    \"time_s\": 300,\n                    \"created_at\": \"2025-03-13 15:27:43\",\n                    \"created_by\": 1,\n                    \"updated_at\": \"2025-03-14 01:53:46\",\n                    \"updated_by\": 1\n                },\n                \"client\": {\n                    \"id\": 1,\n                    \"name\": \"Admin\",\n                    \"email\": \"admin@gmail.com\",\n                    \"roles_comma_seperated\": \"Super Admin\",\n                    \"roles_names_array\": [\n                        \"Super Admin\"\n                    ]\n                }\n            },\n            {\n                \"id\": 5,\n                \"purchase_type_id\": 1,\n                \"mock_test_id\": 1,\n                \"amount\": 100,\n                \"client_id\": 1,\n                \"created_at\": \"2025-04-08 18:20:45\",\n                \"created_by\": 1,\n                \"updated_at\": null,\n                \"updated_by\": null,\n                \"purchase_type\": {\n                    \"id\": 1,\n                    \"purchase_type\": \"Mock Test\"\n                },\n                \"mock_test\": {\n                    \"id\": 1,\n                    \"title\": \"testtttttttttttt\",\n                    \"desc\": \"test\",\n                    \"file_path\": \"test\",\n                    \"price\": 100,\n                    \"time_s\": 300,\n                    \"created_at\": \"2025-03-13 15:27:43\",\n                    \"created_by\": 1,\n                    \"updated_at\": \"2025-03-14 01:53:46\",\n                    \"updated_by\": 1\n                },\n                \"client\": {\n                    \"id\": 1,\n                    \"name\": \"Admin\",\n                    \"email\": \"admin@gmail.com\",\n                    \"roles_comma_seperated\": \"Super Admin\",\n                    \"roles_names_array\": [\n                        \"Super Admin\"\n                    ]\n                }\n            },\n            {\n                \"id\": 4,\n                \"purchase_type_id\": 1,\n                \"mock_test_id\": 1,\n                \"amount\": 100,\n                \"client_id\": 1,\n                \"created_at\": \"2025-04-08 18:20:37\",\n                \"created_by\": 1,\n                \"updated_at\": null,\n                \"updated_by\": null,\n                \"purchase_type\": {\n                    \"id\": 1,\n                    \"purchase_type\": \"Mock Test\"\n                },\n                \"mock_test\": {\n                    \"id\": 1,\n                    \"title\": \"testtttttttttttt\",\n                    \"desc\": \"test\",\n                    \"file_path\": \"test\",\n                    \"price\": 100,\n                    \"time_s\": 300,\n                    \"created_at\": \"2025-03-13 15:27:43\",\n                    \"created_by\": 1,\n                    \"updated_at\": \"2025-03-14 01:53:46\",\n                    \"updated_by\": 1\n                },\n                \"client\": {\n                    \"id\": 1,\n                    \"name\": \"Admin\",\n                    \"email\": \"admin@gmail.com\",\n                    \"roles_comma_seperated\": \"Super Admin\",\n                    \"roles_names_array\": [\n                        \"Super Admin\"\n                    ]\n                }\n            },\n            {\n                \"id\": 3,\n                \"purchase_type_id\": 1,\n                \"mock_test_id\": 1,\n                \"amount\": 100,\n                \"client_id\": 1,\n                \"created_at\": \"2025-04-08 18:10:40\",\n                \"created_by\": 1,\n                \"updated_at\": null,\n                \"updated_by\": null,\n                \"purchase_type\": {\n                    \"id\": 1,\n                    \"purchase_type\": \"Mock Test\"\n                },\n                \"mock_test\": {\n                    \"id\": 1,\n                    \"title\": \"testtttttttttttt\",\n                    \"desc\": \"test\",\n                    \"file_path\": \"test\",\n                    \"price\": 100,\n                    \"time_s\": 300,\n                    \"created_at\": \"2025-03-13 15:27:43\",\n                    \"created_by\": 1,\n                    \"updated_at\": \"2025-03-14 01:53:46\",\n                    \"updated_by\": 1\n                },\n                \"client\": {\n                    \"id\": 1,\n                    \"name\": \"Admin\",\n                    \"email\": \"admin@gmail.com\",\n                    \"roles_comma_seperated\": \"Super Admin\",\n                    \"roles_names_array\": [\n                        \"Super Admin\"\n                    ]\n                }\n            },\n            {\n                \"id\": 2,\n                \"purchase_type_id\": 1,\n                \"mock_test_id\": 1,\n                \"amount\": 100,\n                \"client_id\": 1,\n                \"created_at\": \"2025-04-08 18:07:59\",\n                \"created_by\": 1,\n                \"updated_at\": null,\n                \"updated_by\": null,\n                \"purchase_type\": {\n                    \"id\": 1,\n                    \"purchase_type\": \"Mock Test\"\n                },\n                \"mock_test\": {\n                    \"id\": 1,\n                    \"title\": \"testtttttttttttt\",\n                    \"desc\": \"test\",\n                    \"file_path\": \"test\",\n                    \"price\": 100,\n                    \"time_s\": 300,\n                    \"created_at\": \"2025-03-13 15:27:43\",\n                    \"created_by\": 1,\n                    \"updated_at\": \"2025-03-14 01:53:46\",\n                    \"updated_by\": 1\n                },\n                \"client\": {\n                    \"id\": 1,\n                    \"name\": \"Admin\",\n                    \"email\": \"admin@gmail.com\",\n                    \"roles_comma_seperated\": \"Super Admin\",\n                    \"roles_names_array\": [\n                        \"Super Admin\"\n                    ]\n                }\n            },\n            {\n                \"id\": 1,\n                \"purchase_type_id\": 1,\n                \"mock_test_id\": 1,\n                \"amount\": 100,\n                \"client_id\": 1,\n                \"created_at\": \"2025-04-08 18:07:54\",\n                \"created_by\": 1,\n                \"updated_at\": null,\n                \"updated_by\": null,\n                \"purchase_type\": {\n                    \"id\": 1,\n                    \"purchase_type\": \"Mock Test\"\n                },\n                \"mock_test\": {\n                    \"id\": 1,\n                    \"title\": \"testtttttttttttt\",\n                    \"desc\": \"test\",\n                    \"file_path\": \"test\",\n                    \"price\": 100,\n                    \"time_s\": 300,\n                    \"created_at\": \"2025-03-13 15:27:43\",\n                    \"created_by\": 1,\n                    \"updated_at\": \"2025-03-14 01:53:46\",\n                    \"updated_by\": 1\n                },\n                \"client\": {\n                    \"id\": 1,\n                    \"name\": \"Admin\",\n                    \"email\": \"admin@gmail.com\",\n                    \"roles_comma_seperated\": \"Super Admin\",\n                    \"roles_names_array\": [\n                        \"Super Admin\"\n                    ]\n                }\n            }\n        ]\n    },\n    \"message\": [\n        \"Data list\"\n    ],\n    \"errors\": null\n}"
+						}
+					]
+				},
+				{
+					"name": "filter-data",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{token}}",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text",
+								"disabled": true
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": []
+						},
+						"url": {
+							"raw": "{{url}}/api/v1/purchase/filter-data",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"purchase",
+								"filter-data"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "filter-data",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "{{token}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text",
+										"disabled": true
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": []
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/purchase/filter-data",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"purchase",
+										"filter-data"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:84"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 08 Apr 2025 12:09:13 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 08 Apr 2025 12:09:13 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.4.29"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "500"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "498"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"success\",\n    \"code\": 200,\n    \"data\": {\n        \"purchase_type_list\": [\n            {\n                \"value\": 1,\n                \"label\": \"Mock Test\"\n            }\n        ],\n        \"mocktest_list\": [\n            {\n                \"value\": 1,\n                \"label\": \"testtttttttttttt\"\n            }\n        ]\n    },\n    \"message\": [\n        \"filter list\"\n    ],\n    \"errors\": null\n}"
+						}
+					]
+				},
+				{
+					"name": "single-data",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{token}}",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							},
+							{
+								"key": "Accept",
+								"value": "application/json",
+								"type": "text",
+								"disabled": true
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "mock_test_hash",
+									"value": "1",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{url}}/api/v1/purchase/single-data/1",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"purchase",
+								"single-data",
+								"1"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "single-data",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "{{token}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text",
+										"disabled": true
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "id",
+											"value": "1",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/purchase/single-data/1",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"purchase",
+										"single-data",
+										"1"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:84"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 08 Apr 2025 12:09:51 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 08 Apr 2025 12:09:51 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.4.29"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "500"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "496"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"success\",\n    \"code\": 200,\n    \"data\": {\n        \"id\": 1,\n        \"purchase_type_id\": 1,\n        \"mock_test_id\": 1,\n        \"amount\": 100,\n        \"client_id\": 1,\n        \"created_at\": \"2025-04-08 18:07:54\",\n        \"created_by\": 1,\n        \"updated_at\": null,\n        \"updated_by\": null,\n        \"purchase_type\": {\n            \"id\": 1,\n            \"purchase_type\": \"Mock Test\"\n        },\n        \"mock_test\": {\n            \"id\": 1,\n            \"title\": \"testtttttttttttt\",\n            \"desc\": \"test\",\n            \"file_path\": \"test\",\n            \"price\": 100,\n            \"created_at\": \"2025-03-13 15:27:43\",\n            \"created_by\": 1,\n            \"updated_at\": \"2025-03-14 01:53:46\",\n            \"updated_by\": 1\n        }\n    },\n    \"message\": [\n        \"Single data\"\n    ],\n    \"errors\": null\n}"
+						},
+						{
+							"name": "single-data",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "{{token}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text",
+										"disabled": true
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "id",
+											"value": "1",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/purchase/single-data/1",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"purchase",
+										"single-data",
+										"1"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:84"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 09 Apr 2025 05:13:08 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 09 Apr 2025 05:13:08 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.4.29"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "500"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "497"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"success\",\n    \"code\": 200,\n    \"data\": {\n        \"id\": 1,\n        \"purchase_type_id\": 1,\n        \"mock_test_id\": 1,\n        \"amount\": 100,\n        \"client_id\": 1,\n        \"created_at\": \"2025-04-08 18:07:54\",\n        \"created_by\": 1,\n        \"updated_at\": null,\n        \"updated_by\": null,\n        \"purchase_type\": {\n            \"id\": 1,\n            \"purchase_type\": \"Mock Test\"\n        },\n        \"mock_test\": {\n            \"id\": 1,\n            \"title\": \"testtttttttttttt\",\n            \"desc\": \"test\",\n            \"file_path\": \"test\",\n            \"price\": 100,\n            \"time_s\": 300,\n            \"created_at\": \"2025-03-13 15:27:43\",\n            \"created_by\": 1,\n            \"updated_at\": \"2025-03-14 01:53:46\",\n            \"updated_by\": 1\n        },\n        \"client\": {\n            \"id\": 1,\n            \"name\": \"Admin\",\n            \"email\": \"admin@gmail.com\",\n            \"roles_comma_seperated\": \"Super Admin\",\n            \"roles_names_array\": [\n                \"Super Admin\"\n            ]\n        }\n    },\n    \"message\": [\n        \"Single data\"\n    ],\n    \"errors\": null\n}"
+						}
+					]
+				},
+				{
+					"name": "purchase",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{token}}",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "purchase_type_id",
+									"value": "1",
+									"type": "text"
+								},
+								{
+									"key": "mock_test_hash",
+									"value": "dacec2a42e03c6e5708d0e3c781049",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{url}}/api/v1/purchase/purchase",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"purchase",
+								"purchase"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "purchase",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "{{token}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "purchase_type_id",
+											"value": "1",
+											"type": "text"
+										},
+										{
+											"key": "mock_test_id",
+											"value": "1",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/purchase/purchase",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"purchase",
+										"purchase"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:84"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 09 Apr 2025 04:41:01 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 09 Apr 2025 04:41:01 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.4.29"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "500"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "499"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"success\",\n    \"code\": 200,\n    \"data\": {\n        \"purchase_type_id\": \"1\",\n        \"mock_test_id\": \"1\",\n        \"amount\": 100,\n        \"client_id\": 1,\n        \"created_at\": \"2025-04-09T04:41:01.868359Z\",\n        \"created_by\": 1,\n        \"id\": 10\n    },\n    \"message\": [\n        \"Make purchase\"\n    ],\n    \"errors\": null\n}"
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Mock Test Attempt",
+			"item": [
+				{
+					"name": "initiate",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{token}}",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "mock_test_hash",
+									"value": "dacec2a42e03c6e5708d0e3c781049",
+									"type": "text"
+								},
+								{
+									"key": "mock_test_hash",
+									"value": "0c9831fa26ea9f81d71b7a9d63280c",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "mock_test_hash",
+									"value": "d0528da5c5f0a537efe826bbb82017",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "mock_test_hash",
+									"value": "d9cb97ae00f25c7f85d608b6dab9c1",
+									"type": "text",
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "{{url}}/api/v1/mock-test-attempt/initiate",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"mock-test-attempt",
+								"initiate"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "initiate",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "{{token}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "mock_test_hash",
+											"value": "dacec2a42e03c6e5708d0e3c781049",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/mock-test-attempt/initiate",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"mock-test-attempt",
+										"initiate"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:84"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 23 Apr 2025 12:57:47 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 23 Apr 2025 12:57:47 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.4.29"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "500"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "498"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"success\",\n    \"code\": 200,\n    \"data\": {\n        \"id\": 2,\n        \"mock_test_id\": 1,\n        \"client_id\": 1,\n        \"total_questions\": 2,\n        \"total_right_answers\": 0,\n        \"total_wrong_answers\": 0,\n        \"mock_test_pass_level_id\": null,\n        \"final_submit_time\": null,\n        \"mock_test_attempt_hash\": \"5LGhZEd9R4BtockpAc2txWgb4YFnYR\",\n        \"total_submitted\": 0,\n        \"total_remaining\": 0,\n        \"expired_at\": \"2025-04-23 19:02:47\",\n        \"time_s\": 300,\n        \"last_mock_test_attempt_ques_id\": null,\n        \"created_at\": \"2025-04-23 18:57:47\",\n        \"created_by\": 1,\n        \"updated_at\": null,\n        \"updated_by\": null,\n        \"mock_test\": {\n            \"id\": 1,\n            \"mock_test_hash\": \"dacec2a42e03c6e5708d0e3c781049\",\n            \"title\": \"testtttttttttttt\",\n            \"desc\": \"test\",\n            \"file_path\": \"test\",\n            \"price\": 100,\n            \"time_s\": 300,\n            \"created_at\": \"2025-03-13 15:27:43\",\n            \"created_by\": 1,\n            \"updated_at\": \"2025-03-14 01:53:46\",\n            \"updated_by\": 1\n        },\n        \"mock_test_attempt_ques\": [\n            {\n                \"id\": 1,\n                \"mock_test_attempt_id\": 2,\n                \"mock_test_ques_id\": 3,\n                \"mock_test_id\": 1,\n                \"client_id\": 1,\n                \"attempted_answer\": \"\",\n                \"real_answer\": \"9\",\n                \"is_correct\": 0,\n                \"created_at\": null,\n                \"created_by\": null,\n                \"updated_at\": null,\n                \"updated_by\": null\n            },\n            {\n                \"id\": 2,\n                \"mock_test_attempt_id\": 2,\n                \"mock_test_ques_id\": 4,\n                \"mock_test_id\": 1,\n                \"client_id\": 1,\n                \"attempted_answer\": \"\",\n                \"real_answer\": \"13,14\",\n                \"is_correct\": 0,\n                \"created_at\": null,\n                \"created_by\": null,\n                \"updated_at\": null,\n                \"updated_by\": null\n            }\n        ],\n        \"client\": {\n            \"id\": 1,\n            \"name\": \"Admin\",\n            \"email\": \"admin@gmail.com\",\n            \"roles_comma_seperated\": \"Super Admin\",\n            \"roles_names_array\": [\n                \"Super Admin\"\n            ]\n        }\n    },\n    \"message\": [\n        \"Data list\"\n    ],\n    \"errors\": null\n}"
+						}
+					]
+				},
+				{
+					"name": "active-mock-test-info",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{token}}",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": []
+						},
+						"url": {
+							"raw": "{{url}}/api/v1/mock-test-attempt/active-mock-test-info",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"mock-test-attempt",
+								"active-mock-test-info"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "active-mock-test-info",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "{{token}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": []
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/mock-test-attempt/active-mock-test-info",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"mock-test-attempt",
+										"active-mock-test-info"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:84"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 23 Apr 2025 11:35:16 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 23 Apr 2025 11:35:16 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.4.29"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "500"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "499"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"success\",\n    \"code\": 200,\n    \"data\": {\n        \"id\": 1,\n        \"title\": \"testtttttttttttt\",\n        \"desc\": \"test\",\n        \"file_path\": \"test\",\n        \"price\": 100,\n        \"time_s\": 300,\n        \"mock_test_hash\": \"dacec2a42e03c6e5708d0e3c781049\",\n        \"mock_test_ques\": [\n            {\n                \"id\": 3,\n                \"mock_test_id\": 1,\n                \"question\": \"What is the capital of France?\",\n                \"mock_test_quest_type_id\": 1,\n                \"mock_test_ques_options\": [\n                    {\n                        \"id\": 9,\n                        \"mock_test_id\": 1,\n                        \"mock_test_ques_id\": 3,\n                        \"title\": \"Paris\"\n                    },\n                    {\n                        \"id\": 10,\n                        \"mock_test_id\": 1,\n                        \"mock_test_ques_id\": 3,\n                        \"title\": \"London\"\n                    },\n                    {\n                        \"id\": 11,\n                        \"mock_test_id\": 1,\n                        \"mock_test_ques_id\": 3,\n                        \"title\": \"Berlin\"\n                    },\n                    {\n                        \"id\": 12,\n                        \"mock_test_id\": 1,\n                        \"mock_test_ques_id\": 3,\n                        \"title\": \"Madrid\"\n                    }\n                ],\n                \"mock_test_quest_type\": {\n                    \"id\": 1,\n                    \"question_type\": \"Single Answer\"\n                }\n            },\n            {\n                \"id\": 4,\n                \"mock_test_id\": 1,\n                \"question\": \"Which of the following are programming languages?\",\n                \"mock_test_quest_type_id\": 2,\n                \"mock_test_ques_options\": [\n                    {\n                        \"id\": 13,\n                        \"mock_test_id\": 1,\n                        \"mock_test_ques_id\": 4,\n                        \"title\": \"Python\"\n                    },\n                    {\n                        \"id\": 14,\n                        \"mock_test_id\": 1,\n                        \"mock_test_ques_id\": 4,\n                        \"title\": \"JavaScript\"\n                    },\n                    {\n                        \"id\": 15,\n                        \"mock_test_id\": 1,\n                        \"mock_test_ques_id\": 4,\n                        \"title\": \"HTML\"\n                    },\n                    {\n                        \"id\": 16,\n                        \"mock_test_id\": 1,\n                        \"mock_test_ques_id\": 4,\n                        \"title\": \"CSS\"\n                    }\n                ],\n                \"mock_test_quest_type\": {\n                    \"id\": 2,\n                    \"question_type\": \"Multiple Answer\"\n                }\n            }\n        ]\n    },\n    \"message\": [\n        \"Data list\"\n    ],\n    \"errors\": null\n}"
+						},
+						{
+							"name": "active-mock-test-info - failed",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "{{token}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": []
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/mock-test-attempt/active-mock-test-info",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"mock-test-attempt",
+										"active-mock-test-info"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:84"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 23 Apr 2025 11:36:57 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 23 Apr 2025 11:36:57 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.4.29"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "500"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "497"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"failed\",\n    \"code\": 422,\n    \"data\": null,\n    \"message\": [\n        \"You don't have an active attempt for a test.\"\n    ],\n    \"errors\": null\n}"
+						}
+					]
+				},
+				{
+					"name": "active-mock-test-single-qa-submit",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{token}}",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "mock_test_ques_id",
+									"value": "3",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "attempted_answer",
+									"value": "9",
+									"description": "arrray to comma seperated ex: 9,128",
+									"type": "text",
+									"disabled": true
+								},
+								{
+									"key": "mock_test_ques_id",
+									"value": "4",
+									"type": "text"
+								},
+								{
+									"key": "attempted_answer",
+									"value": "13,15",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{url}}/api/v1/mock-test-attempt/active-mock-test-single-qa-submit",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"mock-test-attempt",
+								"active-mock-test-single-qa-submit"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "active-mock-test-single-qa-submit - success",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "{{token}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "attempted_answer",
+											"value": "9",
+											"description": "arrray to comma seperated ex: 9,128",
+											"type": "text"
+										},
+										{
+											"key": "mock_test_ques_id",
+											"value": "3",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/mock-test-attempt/active-mock-test-single-qa-submit",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"mock-test-attempt",
+										"active-mock-test-single-qa-submit"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:84"
+								},
+								{
+									"key": "Date",
+									"value": "Thu, 24 Apr 2025 05:26:45 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Thu, 24 Apr 2025 05:26:45 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.4.29"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "500"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "495"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"success\",\n    \"code\": 200,\n    \"data\": 1,\n    \"message\": [\n        \"Data list\"\n    ],\n    \"errors\": null\n}"
+						},
+						{
+							"name": "active-mock-test-single-qa-submit - fail",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "{{token}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "attempted_answer",
+											"value": "9",
+											"description": "arrray to comma seperated ex: 9,128",
+											"type": "text"
+										},
+										{
+											"key": "mock_test_ques_id",
+											"value": "30",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/mock-test-attempt/active-mock-test-single-qa-submit",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"mock-test-attempt",
+										"active-mock-test-single-qa-submit"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:84"
+								},
+								{
+									"key": "Date",
+									"value": "Thu, 24 Apr 2025 05:26:31 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Thu, 24 Apr 2025 05:26:31 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.4.29"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "500"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "496"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"error\",\n    \"code\": 422,\n    \"data\": null,\n    \"message\": [\n        \"The specified question does not exist.\",\n        \"You're not currently participating in an active test that includes this question.\"\n    ],\n    \"errors\": [\n        {\n            \"field\": \"mock_test_ques_id\",\n            \"message\": \"The specified question does not exist.\"\n        },\n        {\n            \"field\": \"mock_test_ques_id\",\n            \"message\": \"You're not currently participating in an active test that includes this question.\"\n        }\n    ]\n}"
+						}
+					]
+				},
+				{
+					"name": "active-mock-test-final-submit",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{token}}",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": []
+						},
+						"url": {
+							"raw": "{{url}}/api/v1/mock-test-attempt/active-mock-test-final-submit",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"mock-test-attempt",
+								"active-mock-test-final-submit"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "active-mock-test-final-submit",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "{{token}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": []
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/mock-test-attempt/active-mock-test-final-submit",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"mock-test-attempt",
+										"active-mock-test-final-submit"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:84"
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 27 Apr 2025 09:01:47 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 27 Apr 2025 09:01:47 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.4.29"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "500"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "499"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"success\",\n    \"code\": 200,\n    \"data\": 1,\n    \"message\": [\n        \"Data list\"\n    ],\n    \"errors\": null\n}"
+						}
+					]
+				},
+				{
+					"name": "mock-test-result-info",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "{{token}}",
+								"type": "text"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "mock_test_attempt_id",
+									"value": "18",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{url}}/api/v1/mock-test-attempt/mock-test-result-info",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"mock-test-attempt",
+								"mock-test-result-info"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "mock-test-result-info",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "{{token}}",
+										"type": "text"
+									},
+									{
+										"key": "Content-Type",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "mock_test_attempt_id",
+											"value": "18",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{url}}/api/v1/mock-test-attempt/mock-test-result-info",
+									"host": [
+										"{{url}}"
+									],
+									"path": [
+										"api",
+										"v1",
+										"mock-test-attempt",
+										"mock-test-result-info"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Host",
+									"value": "localhost:84"
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 27 Apr 2025 09:58:43 GMT"
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 27 Apr 2025 09:58:43 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "close"
+								},
+								{
+									"key": "X-Powered-By",
+									"value": "PHP/7.4.29"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "X-RateLimit-Limit",
+									"value": "500"
+								},
+								{
+									"key": "X-RateLimit-Remaining",
+									"value": "499"
+								},
+								{
+									"key": "Vary",
+									"value": "Origin"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": \"success\",\n    \"code\": 200,\n    \"data\": {\n        \"id\": 18,\n        \"mock_test_id\": 1,\n        \"client_id\": 1,\n        \"total_questions\": 2,\n        \"total_right_answers\": 0,\n        \"total_wrong_answers\": 1,\n        \"mock_test_pass_level_id\": 2,\n        \"final_submit_time\": \"2025-04-27 14:59:45\",\n        \"mock_test_attempt_hash\": \"R60JqHS4kaoQ6Hgbxj6WZnj3ThQhKx\",\n        \"total_submitted\": 1,\n        \"total_remaining\": 1,\n        \"expired_at\": \"2025-04-27 15:01:47\",\n        \"time_s\": 300,\n        \"last_mock_test_attempt_ques_id\": 4,\n        \"created_at\": \"2025-04-27 12:16:07\",\n        \"created_by\": 1,\n        \"updated_at\": \"2025-04-27 15:01:47\",\n        \"updated_by\": 1,\n        \"mock_test_pass_level\": {\n            \"id\": 2,\n            \"level\": \"Fail\",\n            \"percentage_min\": 0,\n            \"percentage_max\": 0.499\n        },\n        \"mock_test_attempt_ques\": [\n            {\n                \"id\": 41,\n                \"mock_test_attempt_id\": 18,\n                \"mock_test_ques_id\": 3,\n                \"mock_test_id\": 1,\n                \"client_id\": 1,\n                \"attempted_answer\": \"\",\n                \"real_answer\": \"9\",\n                \"is_correct\": 0,\n                \"created_at\": null,\n                \"created_by\": null,\n                \"updated_at\": null,\n                \"updated_by\": null\n            },\n            {\n                \"id\": 42,\n                \"mock_test_attempt_id\": 18,\n                \"mock_test_ques_id\": 4,\n                \"mock_test_id\": 1,\n                \"client_id\": 1,\n                \"attempted_answer\": \"13,15\",\n                \"real_answer\": \"13,14\",\n                \"is_correct\": 0,\n                \"created_at\": null,\n                \"created_by\": null,\n                \"updated_at\": \"2025-04-27 14:59:45\",\n                \"updated_by\": 1\n            }\n        ],\n        \"mock_test\": {\n            \"id\": 1,\n            \"mock_test_hash\": \"dacec2a42e03c6e5708d0e3c781049\",\n            \"title\": \"testtttttttttttt\",\n            \"desc\": \"test\",\n            \"file_path\": \"test\",\n            \"price\": 100,\n            \"time_s\": 300,\n            \"created_at\": \"2025-03-13 15:27:43\",\n            \"created_by\": 1,\n            \"updated_at\": \"2025-03-14 01:53:46\",\n            \"updated_by\": 1,\n            \"mock_test_ques\": [\n                {\n                    \"id\": 3,\n                    \"mock_test_id\": 1,\n                    \"question\": \"What is the capital of France?\",\n                    \"mock_test_quest_type_id\": 1,\n                    \"created_at\": \"2025-03-13 15:29:34\",\n                    \"answer_detail\": \"only Paris is the correct answer.\",\n                    \"mock_test_ques_options\": [\n                        {\n                            \"id\": 9,\n                            \"mock_test_id\": 1,\n                            \"mock_test_ques_id\": 3,\n                            \"title\": \"Paris\",\n                            \"is_answer\": 1,\n                            \"created_at\": \"2025-03-13 15:29:34\"\n                        },\n                        {\n                            \"id\": 10,\n                            \"mock_test_id\": 1,\n                            \"mock_test_ques_id\": 3,\n                            \"title\": \"London\",\n                            \"is_answer\": 0,\n                            \"created_at\": \"2025-03-13 15:29:34\"\n                        },\n                        {\n                            \"id\": 11,\n                            \"mock_test_id\": 1,\n                            \"mock_test_ques_id\": 3,\n                            \"title\": \"Berlin\",\n                            \"is_answer\": 0,\n                            \"created_at\": \"2025-03-13 15:29:34\"\n                        },\n                        {\n                            \"id\": 12,\n                            \"mock_test_id\": 1,\n                            \"mock_test_ques_id\": 3,\n                            \"title\": \"Madrid\",\n                            \"is_answer\": 0,\n                            \"created_at\": \"2025-03-13 15:29:34\"\n                        }\n                    ],\n                    \"mock_test_quest_type\": {\n                        \"id\": 1,\n                        \"question_type\": \"Single Answer\"\n                    }\n                },\n                {\n                    \"id\": 4,\n                    \"mock_test_id\": 1,\n                    \"question\": \"Which of the following are programming languages?\",\n                    \"mock_test_quest_type_id\": 2,\n                    \"created_at\": \"2025-03-13 15:29:34\",\n                    \"answer_detail\": \"the correct answers are Python, JavaScript.\",\n                    \"mock_test_ques_options\": [\n                        {\n                            \"id\": 13,\n                            \"mock_test_id\": 1,\n                            \"mock_test_ques_id\": 4,\n                            \"title\": \"Python\",\n                            \"is_answer\": 1,\n                            \"created_at\": \"2025-03-13 15:29:34\"\n                        },\n                        {\n                            \"id\": 14,\n                            \"mock_test_id\": 1,\n                            \"mock_test_ques_id\": 4,\n                            \"title\": \"JavaScript\",\n                            \"is_answer\": 1,\n                            \"created_at\": \"2025-03-13 15:29:34\"\n                        },\n                        {\n                            \"id\": 15,\n                            \"mock_test_id\": 1,\n                            \"mock_test_ques_id\": 4,\n                            \"title\": \"HTML\",\n                            \"is_answer\": 0,\n                            \"created_at\": \"2025-03-13 15:29:34\"\n                        },\n                        {\n                            \"id\": 16,\n                            \"mock_test_id\": 1,\n                            \"mock_test_ques_id\": 4,\n                            \"title\": \"CSS\",\n                            \"is_answer\": 0,\n                            \"created_at\": \"2025-03-13 15:29:34\"\n                        }\n                    ],\n                    \"mock_test_quest_type\": {\n                        \"id\": 2,\n                        \"question_type\": \"Multiple Answer\"\n                    }\n                }\n            ]\n        }\n    },\n    \"message\": [\n        \"Data list\"\n    ],\n    \"errors\": null\n}"
+						}
+					]
+				}
+			]
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "url",
+			"value": "localhost:8001"
+		},
+		{
+			"key": "token",
+			"value": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIxIiwianRpIjoiODZjYTFjYjU3OTFhZWE0YjcwYzZlYmJkZjk2MjZiMGFkOWNlYWUxZWEzNGFiNjg4NDFhMDQwODNhMDZjNmQ3ZjU3MThiNDA4MDAxZDEzZmYiLCJpYXQiOjE2MjcyMDE2NzMsIm5iZiI6MTYyNzIwMTY3MywiZXhwIjoxNjI4NDk3NjczLCJzdWIiOiIxNyIsInNjb3BlcyI6W119.pP5t4-GlX2rgRh8Yx9sRxUjHUXTpC5l_GbHM4Jn8QC2Lf31EJf1rJKIq35KRc7sjp4zc5Xdmm5nwbAZGO2VtBGLPEjwwpC3FySsjb94r7ZZv-b-4Q1kw30m8eXWz5XNjCXuf3hmtTfBqnL5MI6eX0CGVhNoLChLt-Q4PlCJRsw0wJ1ZpIHg5FbIwbpWGKo7Mphlg75-riOzTxK38Px_tiHEvhPFx13PwDGnEt7XsUR0oj2BV8i0DazjgJKxUBO5MG_8iDvU5XfroQ_zjCTuI4jwJqaV8F-70RAi22j-vinZ5HcstVuH7yL4Ck-j0tamorHKaRaIHYtQ60Akr36BOMN9PMuEMa1Av2kE2acJhEn4qsYir_RnxB4rrTW5oPouxd11QC35Q0DjwCPe-uaPB91NMhehE6oxg8wVcGfrLG7FlMVZ1bb6QYhPjdGw9roQ0HpZ5KMw6ZaIQP8HnW5JUk-qiTPPAKttbKZ82buyTEo0T2S7VKTtpLWNulTtpv1XCu5PiDErBtrYwXt98E7Ar3eUsg4rp5UH9Q7jiGrxXBikhC1uYlmU8DBFrdoItEGxaSaNtda5fXdKIxbsCLyau_3xnVWO8yjU_yJn-vxRVKpcSs2FlFyM71LaWQT3gUcIZakUN4kWw8JUxRH5BHZOEv9s0a7ucug45Hnq-6Q5NaBs"
+		}
+	]
+}
